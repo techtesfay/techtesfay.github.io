@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:38:24.970038+00:00",
+  "generated_at": "2026-11-28T23:01:26.263412+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -213,6 +213,14 @@
       "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainabl"
     },
     {
+      "title": "AI Is Exposing Problems Security Has Lived With for Years",
+      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-11-25T14:06:06+00:00",
+      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
+    },
+    {
       "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
       "source": "Dark Reading",
@@ -243,14 +251,6 @@
       "category": "cybersecurity",
       "published": "2026-11-25T02:00:03+00:00",
       "summary": ""
-    },
-    {
-      "title": "Satellites Have a Ground-Level Cybersecurity Problem",
-      "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-24T22:05:34+00:00",
-      "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace."
     },
     {
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
