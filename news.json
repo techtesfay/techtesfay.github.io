@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:39:18.279260+00:00",
+  "generated_at": "2026-11-29T23:25:07.982569+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33556",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-11-29T21:02:10+00:00",
+      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotte"
+    },
     {
       "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
       "link": "https://isc.sans.edu/diary/rss/33544",
@@ -323,14 +331,6 @@
       "category": "ai",
       "published": "2026-11-24T00:00:00+00:00",
       "summary": ""
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
     }
   ]
 }
