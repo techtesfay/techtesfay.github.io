@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:46:27.833340+00:00",
+  "generated_at": "2026-11-30T17:35:08.961285+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,20 +13,284 @@
   ],
   "items": [
     {
-      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-      "link": "https://isc.sans.edu/diary/rss/33558",
-      "source": "SANS Internet Storm Center",
+      "title": "College Board says \u2018sophisticated AI tools\u2019 used to breach user accounts",
+      "link": "https://therecord.media/cyberattack-college-board-ai",
+      "source": "The Record",
       "category": "cybersecurity",
-      "published": "2026-11-30T02:00:03+00:00",
-      "summary": ""
+      "published": "2026-11-30T16:45:00+00:00",
+      "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using \u201csophisticated AI tools.\u201d"
+    },
+    {
+      "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-11-30T16:40:30+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. A frontier lab is rumored to "
     },
     {
       "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
       "link": "https://isc.sans.edu/diary/rss/33556",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-11-29T21:02:10+00:00",
+      "published": "2026-11-30T16:34:34+00:00",
       "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotte"
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T16:02:56+00:00",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found"
+    },
+    {
+      "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+      "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-11-30T15:55:00+00:00",
+      "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown."
+    },
+    {
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-11-30T15:48:50+00:00",
+      "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
+    },
+    {
+      "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T15:16:38+00:00",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can becom"
+    },
+    {
+      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+      "link": "https://therecord.media/russia-post-cyberattack-sentencing",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia\u2019s state-owned postal service."
+    },
+    {
+      "title": "Japan\u2019s JERA power company says it was hacked",
+      "link": "https://therecord.media/japan-jera-cyberattack-energy",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-11-30T13:30:00+00:00",
+      "summary": "Japan\u2019s largest power generation company, JERA, said an unauthorized party accessed its systems."
+    },
+    {
+      "title": "Czechia suspends government portals, digital ID service after cyberattack",
+      "link": "https://therecord.media/czechia-cyberattack-europe-hackers",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-11-30T13:15:00+00:00",
+      "summary": "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack, amid reports of similar incidents targeting public institutions across Europe."
+    },
+    {
+      "title": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy",
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-11-30T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, "
+    },
+    {
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-11-30T13:00:00+00:00",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense"
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T12:23:02+00:00",
+      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. T"
+    },
+    {
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T12:04:14+00:00",
+      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the t"
+    },
+    {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T10:43:14+00:00",
+      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem uploa"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-11-30T10:00:00+00:00",
+      "summary": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction R"
+    },
+    {
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T08:51:11+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (\u6559\u7236\u79d1\u6280) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto an"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-11-30T05:46:07+00:00",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communic"
+    },
+    {
+      "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+      "link": "https://arxiv.org/abs/2611.35031",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35031v1 Announce Type: new Abstract: Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts. That leaves out the attacker wh"
+    },
+    {
+      "title": "From Entry Point to Impact: A Survey of In-Vehicle Cybersecurity Threats, Mitigations, and Open Research Directions",
+      "link": "https://arxiv.org/abs/2611.35033",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35033v1 Announce Type: new Abstract: The increasing complexity and connectivity of modern vehicles have significantly expanded the attack surface of in-vehicle systems. While in-vehicle networks and sensors en"
+    },
+    {
+      "title": "Admissible Perturbations in Piecewise-Smooth Computation",
+      "link": "https://arxiv.org/abs/2611.35034",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35034v1 Announce Type: new Abstract: A parameter update can change a discrete routing decision and invalidate an output bound derived on the original branch. For a finite acyclic graph with comparison-based ga"
+    },
+    {
+      "title": "VULNSEER: Layer-Wise Exploit State Re-expression for Vulnerable-Dependency Exploit Payload Synthesis",
+      "link": "https://arxiv.org/abs/2611.35036",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35036v1 Announce Type: new Abstract: Modern Java applications widely reuse third-party libraries, but the presence or reachability of a vulnerable dependency does not necessarily imply that the client project "
+    },
+    {
+      "title": "From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing",
+      "link": "https://arxiv.org/abs/2611.35039",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35039v1 Announce Type: new Abstract: Large language models (LLMs) have enabled a new generation of systems for penetration testing, yet their practical capability boundaries remain poorly understood. Existing "
+    },
+    {
+      "title": "An Ensemble Machine Learning Approach for Detecting Intrusion using Advance Feature Selection Technique",
+      "link": "https://arxiv.org/abs/2611.35058",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35058v1 Announce Type: new Abstract: The growing number of cyberattacks has increased the demand for effective Network Intrusion Detection Systems (NIDSs). Existing detection systems use traditional machine le"
+    },
+    {
+      "title": "PACT: Making Privacy Governance Executable at Data Interfaces",
+      "link": "https://arxiv.org/abs/2611.35135",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35135v1 Announce Type: new Abstract: Privacy evaluations can reveal sensitive information without establishing whether an observed exposure violates an applicable governance requirement. Existing approaches of"
+    },
+    {
+      "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
+      "link": "https://arxiv.org/abs/2611.35163",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35163v1 Announce Type: new Abstract: AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulner"
+    },
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "link": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create s"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "link": "https://arxiv.org/abs/2611.35069",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the g"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "link": "https://arxiv.org/abs/2611.35150",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where ext"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "link": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35156v1 Announce Type: new Abstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "link": "https://arxiv.org/abs/2611.35158",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to p"
+    },
+    {
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "link": "https://arxiv.org/abs/2611.35160",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting bench"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "link": "https://arxiv.org/abs/2611.35183",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "link": "https://arxiv.org/abs/2611.35187",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-11-30T05:00:00+00:00",
+      "summary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial abili"
+    },
+    {
+      "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+      "link": "https://isc.sans.edu/diary/rss/33558",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-11-30T02:00:03+00:00",
+      "summary": ""
     },
     {
       "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
@@ -61,276 +325,12 @@
       "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, w"
     },
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T16:36:11+00:00",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military ag"
-    },
-    {
       "title": "Matters.AI Lands India\u2019s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
       "link": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-11-27T15:27:20+00:00",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterpr"
-    },
-    {
-      "title": "Japan\u2019s education ministry discloses breach of government procurement system",
-      "link": "https://therecord.media/japan-education-ministry-cyberattack",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-11-27T14:15:00+00:00",
-      "summary": "Japan\u2019s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses."
-    },
-    {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-27T14:00:00+00:00",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems."
-    },
-    {
-      "title": "Software giant SAP confirms cyber incident amid reports of source code breach",
-      "link": "https://therecord.media/sap-germany-cyberattack-github",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-11-27T13:15:00+00:00",
-      "summary": "German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company\u2019s source code."
-    },
-    {
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-27T13:00:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re"
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T11:49:34+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSe"
-    },
-    {
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-27T10:48:47+00:00",
-      "summary": "Every year, the editors at MIT Technology Review select 35 of the world\u2019s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition i"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T10:32:18+00:00",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells alm"
-    },
-    {
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-27T10:00:00+00:00",
-      "summary": "Over the last few weeks, I\u2019ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Toda"
-    },
-    {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T09:29:30+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that m"
-    },
-    {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "link": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T06:04:20+00:00",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the a"
-    },
-    {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-27T05:48:20+00:00",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be "
-    },
-    {
-      "title": "Cyberattack disrupts global news distribution platform at France\u2019s AFP",
-      "link": "https://therecord.media/france-afp-hit-by-cyberattack",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "French international news agency Agence France-Presse was hit by a cyberattack Thursday, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide."
-    },
-    {
-      "title": "British government takes services offline following \u2018cyber incident\u2019",
-      "link": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-11-27T00:00:00+00:00",
-      "summary": "The Department for Work and Pensions said Friday that it had experienced a cyber incident, with several services taken down as a precaution."
-    },
-    {
-      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
-      "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-11-26T19:39:57+00:00",
-      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install o"
-    },
-    {
-      "title": "The Download: Better bionic hands and AI\u2019s natural-gas boom",
-      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-26T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The next generation of bionic hands is here\u2014and they can feel Avi Davidson lost hi"
-    },
-    {
-      "title": "The next generation of bionic hands is here\u2014and they can feel",
-      "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-26T09:59:00+00:00",
-      "summary": "Avi Davidson lost his left hand as a teenager. Since then, he\u2019s cycled through a few prosthetics. But his latest is different\u2014it\u2019s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For "
-    },
-    {
-      "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "A previously undocumented Iranian threat group called \"Volant Manticore\" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran."
-    },
-    {
-      "title": "UK\u2019s long-awaited National Cyber Action Plan delayed until December",
-      "link": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-11-26T00:00:00+00:00",
-      "summary": "Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9."
-    },
-    {
-      "title": "How data centers are driving a US natural-gas boom",
-      "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-25T17:00:00+00:00",
-      "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I\u2019ve lost count of how many times he\u2019s already been proved right. Sure, it\u2019s te"
-    },
-    {
-      "title": "Attackers Target .NET Developers With Poisoned Job Assessments",
-      "link": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-25T15:48:04+00:00",
-      "summary": "Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines."
-    },
-    {
-      "title": "It's a Bot World. We're Just Living in It",
-      "link": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-25T15:20:27+00:00",
-      "summary": "Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally."
-    },
-    {
-      "title": "Cyber Insurers See New Divide: AI Defense 'Haves' & 'Have Nots'",
-      "link": "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-25T15:00:00+00:00",
-      "summary": "Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainabl"
-    },
-    {
-      "title": "AI Is Exposing Problems Security Has Lived With for Years",
-      "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-25T14:06:06+00:00",
-      "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks."
-    },
-    {
-      "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-11-25T14:00:00+00:00",
-      "summary": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region."
-    },
-    {
-      "title": "The Download: AI swamping open records, and firefighting for permafrost",
-      "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-25T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI is straining America\u2019s open records systems AI has intensified investors\u2019 inter"
-    },
-    {
-      "title": "AI is straining America\u2019s open records systems",
-      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-11-25T10:00:00+00:00",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer. During mor"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
-      "link": "https://isc.sans.edu/diary/rss/33554",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-11-25T02:00:03+00:00",
-      "summary": ""
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-11-24T13:00:00+00:00",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-11-24T11:00:00+00:00",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes."
-    },
-    {
-      "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33550",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-11-24T02:32:00+00:00",
-      "summary": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this s"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-      "link": "https://isc.sans.edu/diary/rss/33552",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-11-24T02:00:04+00:00",
-      "summary": ""
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
     }
   ]
 }
