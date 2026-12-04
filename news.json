@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:20:26.252646+00:00",
+  "generated_at": "2026-12-04T19:58:28.848781+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,150 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "DOJ issues guidance on corporate use of AI, saying it will not be a \u2018general regulator\u2019 of deployment",
+      "link": "https://therecord.media/artificial-intelligence-doj-regulation",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T17:30:00+00:00",
+      "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a \u201cgeneral regulator\u201d of AI "
+    },
+    {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "link": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-04T17:26:31+00:00",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE"
+    },
+    {
+      "title": "DoorDash says AI tools used to steal user data",
+      "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T16:47:00+00:00",
+      "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to \u201cfull\u201d bank account details, payment card information or passwords."
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T16:25:19+00:00",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-04T16:16:11+00:00",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, "
+    },
+    {
+      "title": "Expanding AI access for California\u2019s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy."
+    },
+    {
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "link": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency\u2019s offices."
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T14:14:58+00:00",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear."
+    },
+    {
+      "title": "Polish public health institute restricts IT access after cyber incident",
+      "link": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T14:13:00+00:00",
+      "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services."
+    },
+    {
+      "title": "Chrome to ditch widely used cryptography as rumors of \u2018break\u2019 circulate",
+      "link": "https://therecord.media/cryptography-google-chrome-security",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T14:00:00+00:00",
+      "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet\u2019s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnera"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-04T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r"
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-04T12:02:04+00:00",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHu"
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-04T11:36:14+00:00",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio"
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-04T11:01:47+00:00",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned i"
+    },
+    {
+      "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in "
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-04T10:00:00+00:00",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for "
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-04T09:56:39+00:00",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,"
+    },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -187,150 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-03T22:51:31+00:00",
       "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive."
-    },
-    {
-      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-      "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T22:27:31+00:00",
-      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
-    },
-    {
-      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T21:23:04+00:00",
-      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works."
-    },
-    {
-      "title": "What We Missed: 1Password Breached Via GitHub Account",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T20:50:06+00:00",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks."
-    },
-    {
-      "title": "European Commission: Meta likely broke the law by allowing scam ads",
-      "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-03T20:18:00+00:00",
-      "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook."
-    },
-    {
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-03T18:23:43+00:00",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202"
-    },
-    {
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-03T17:45:35+00:00",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it."
-    },
-    {
-      "title": "Port of Rotterdam investigating theft of employee data",
-      "link": "https://therecord.media/rotterdam-port-cyberattack-data",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-03T17:45:00+00:00",
-      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees."
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-03T17:43:10+00:00",
-      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. T"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-03T17:24:41+00:00",
-      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload"
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-03T17:04:49+00:00",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Ligh"
-    },
-    {
-      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-      "link": "https://therecord.media/france-cyberattack-bred-breach",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-03T16:15:00+00:00",
-      "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers\u2019 personal and banking information."
-    },
-    {
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
-      "link": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-03T15:15:00+00:00",
-      "summary": "Britain\u2019s National Cyber Security Centre said that a new threat to encryption affects algorithms \u201ccurrently in use\u201d and is independent from the theoretical attack on next-generation cryptography Anthropic warned about th"
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d"
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation."
-    },
-    {
-      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-      "link": "https://therecord.media/ransomware-united-kingdom-ban",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-03T13:30:00+00:00",
-      "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks."
-    },
-    {
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-03T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership "
-    },
-    {
-      "title": "How we measure alignment",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-03T12:00:00+00:00",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
     }
   ]
 }
