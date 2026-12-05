@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:48:04.559540+00:00",
+  "generated_at": "2026-12-05T23:31:44.164138+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,22 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-05T18:12:30+00:00",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased "
+    },
+    {
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-05T17:28:53+00:00",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne"
+    },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
       "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -35,6 +51,14 @@
       "category": "cybersecurity",
       "published": "2026-12-05T11:04:59+00:00",
       "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Vee"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected."
     },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -67,6 +91,22 @@
       "category": "cybersecurity",
       "published": "2026-12-04T20:39:25+00:00",
       "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+    },
+    {
+      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T18:59:17+00:00",
+      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same."
+    },
+    {
+      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T18:15:04+00:00",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
     },
     {
       "title": "DOJ issues guidance on corporate use of AI, saying it will not be a \u2018general regulator\u2019 of deployment",
@@ -157,22 +197,6 @@
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-04T12:02:04+00:00",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHu"
-    },
-    {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-04T11:36:14+00:00",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructio"
-    },
-    {
       "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
       "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT Technology Review",
@@ -227,22 +251,6 @@
       "category": "cybersecurity",
       "published": "2026-12-03T22:27:31+00:00",
       "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
-    },
-    {
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T21:47:22+00:00",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises."
-    },
-    {
-      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T21:23:04+00:00",
-      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works."
     },
     {
       "title": "Rethinking governance for AI at scale",
@@ -323,14 +331,6 @@
       "category": "ai",
       "published": "2026-12-02T20:00:00+00:00",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "The day before a seminar, George Yoshida\u2019s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
     }
   ]
 }
