@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:58:28.848781+00:00",
+  "generated_at": "2026-12-05T04:54:34.469847+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,22 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "American Bar Association: \u2018AI-powered malicious activity\u2019 has kept website down for 10 days",
+      "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-04T21:00:00+00:00",
+      "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-04T20:39:25+00:00",
+      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+    },
     {
       "title": "DOJ issues guidance on corporate use of AI, saying it will not be a \u2018general regulator\u2019 of deployment",
       "link": "https://therecord.media/artificial-intelligence-doj-regulation",
@@ -91,14 +107,6 @@
       "category": "cybersecurity",
       "published": "2026-12-04T14:13:00+00:00",
       "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services."
-    },
-    {
-      "title": "Chrome to ditch widely used cryptography as rumors of \u2018break\u2019 circulate",
-      "link": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-04T14:00:00+00:00",
-      "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet\u2019s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnera"
     },
     {
       "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
@@ -317,20 +325,12 @@
       "summary": ""
     },
     {
-      "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-      "link": "https://isc.sans.edu/diary/rss/33568",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-03T22:54:45+00:00",
-      "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving "
-    },
-    {
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-03T22:51:31+00:00",
-      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive."
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-04T00:00:00+00:00",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
     }
   ]
 }
