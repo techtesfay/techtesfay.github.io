@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:46:43.739228+00:00",
+  "generated_at": "2026-12-06T23:41:15.736001+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "link": "https://isc.sans.edu/diary/rss/33578",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-06T21:21:01+00:00",
+      "summary": "A new major Wireshark version was released: version 5."
+    },
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
       "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
@@ -323,14 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-02T20:15:39+00:00",
       "summary": "People who&#;x26;#;39;ve set up an AI agent on a Linux server in 2026 may have created a local account for it using the account name from a setup guide. Bots that guess SSH passwords on %%port:22%% have been trying two o"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
     }
   ]
 }
