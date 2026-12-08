@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:42:34.210036+00:00",
+  "generated_at": "2026-12-08T05:50:29.708956+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,142 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events ra"
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical p"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedl"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we p"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "link": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a "
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "link": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator "
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "link": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may sp"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing a"
+    },
+    {
+      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "link": "https://isc.sans.edu/diary/rss/33586",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-08T02:00:03+00:00",
+      "summary": ""
+    },
+    {
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-07T22:53:21+00:00",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable."
+    },
+    {
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "link": "https://isc.sans.edu/diary/rss/33584",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-07T21:49:52+00:00",
+      "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk"
+    },
+    {
+      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-07T21:35:47+00:00",
+      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks."
+    },
+    {
+      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-07T20:44:00+00:00",
+      "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts."
+    },
+    {
+      "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
+      "link": "https://isc.sans.edu/diary/rss/33582",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-07T20:05:35+00:00",
+      "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous "
+    },
+    {
+      "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-07T18:28:21+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography\u2014which hides sensitive data like bank information and state secrets be"
+    },
+    {
+      "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-07T18:20:28+00:00",
+      "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead."
+    },
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-07T17:50:04+00:00",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to C"
+    },
     {
       "title": "UN Refugee Agency says 660,000 impacted by data breach",
       "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
@@ -125,134 +261,6 @@
       "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,"
     },
     {
-      "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
-      "link": "https://arxiv.org/abs/2612.06368",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06368v1 Announce Type: new Abstract: Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised mod"
-    },
-    {
-      "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
-      "link": "https://arxiv.org/abs/2612.06370",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06370v1 Announce Type: new Abstract: As frontier AI technologies dramatically improve their abilities to perform cyber-security and reverse-engineering tasks, it is critical to rigorously and realistically tra"
-    },
-    {
-      "title": "Cryptography for Secure Cooperation among AI Agents",
-      "link": "https://arxiv.org/abs/2612.06371",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06371v1 Announce Type: new Abstract: Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide informat"
-    },
-    {
-      "title": "Keep This Secret: How Confidentiality Instructions Reshape In-Context Secret Leakage",
-      "link": "https://arxiv.org/abs/2612.06374",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06374v1 Announce Type: new Abstract: Language-model assistants hold secrets in context, including credentials, memories, and system prompts. Although instructed not to reveal them, models may leak information "
-    },
-    {
-      "title": "Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding",
-      "link": "https://arxiv.org/abs/2612.06380",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06380v1 Announce Type: new Abstract: Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of gen"
-    },
-    {
-      "title": "Rewriting Can Delete but Not Restore: A Sabotage-Evasion Tradeoff in Defending Fact-Checkers against Persuasion Attacks",
-      "link": "https://arxiv.org/abs/2612.06430",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06430v1 Announce Type: new Abstract: Persuasion attacks rewrite a claim with rhetorical techniques, such as appeals to authority or deliberate vagueness, while keeping it just as true or false. They make fact-"
-    },
-    {
-      "title": "Phantom Robustness: Gradient Evaluations Give False Assurance for Motion-Vector Detectors of AI-Generated Video",
-      "link": "https://arxiv.org/abs/2612.06432",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06432v1 Announce Type: new Abstract: Platforms screen uploads with detectors of AI-generated video, which adversaries evade by altering clips. Detectors that read a video codec's motion vectors are cheap enoug"
-    },
-    {
-      "title": "The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems",
-      "link": "https://arxiv.org/abs/2612.06438",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06438v1 Announce Type: new Abstract: It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is t"
-    },
-    {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "link": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events ra"
-    },
-    {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "link": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical p"
-    },
-    {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedl"
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "link": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we p"
-    },
-    {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "link": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a "
-    },
-    {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "link": "https://arxiv.org/abs/2612.06351",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator "
-    },
-    {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "link": "https://arxiv.org/abs/2612.06375",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may sp"
-    },
-    {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "link": "https://arxiv.org/abs/2612.06379",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing a"
-    },
-    {
       "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
       "link": "https://isc.sans.edu/diary/rss/33580",
       "source": "SANS Internet Storm Center",
@@ -269,28 +277,12 @@
       "summary": "A new major Wireshark version was released: version 5."
     },
     {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-05T18:12:30+00:00",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased "
-    },
-    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI News",
       "category": "ai",
       "published": "2026-12-05T09:00:00+00:00",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected."
-    },
-    {
-      "title": "American Bar Association: \u2018AI-powered malicious activity\u2019 has kept website down for 10 days",
-      "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-04T21:00:00+00:00",
-      "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
     },
     {
       "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
@@ -331,6 +323,14 @@
       "category": "cybersecurity",
       "published": "2026-12-04T16:25:19+00:00",
       "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
+    },
+    {
+      "title": "Expanding AI access for California\u2019s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
     }
   ]
 }
