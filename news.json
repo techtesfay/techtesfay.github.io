@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:50:29.708956+00:00",
+  "generated_at": "2026-12-08T17:18:42.859721+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,68 +13,268 @@
   ],
   "items": [
     {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "link": "https://arxiv.org/abs/2612.06323",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events ra"
+      "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hu"
     },
     {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "link": "https://arxiv.org/abs/2612.06327",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical p"
+      "title": "Energy Systems for the Future",
+      "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-08T15:54:39+00:00",
+      "summary": ""
     },
     {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedl"
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-08T15:45:00+00:00",
+      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx \u2014 its flagship smart farming and autonomous system \u2014 since November."
     },
     {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "link": "https://arxiv.org/abs/2612.06341",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we p"
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-08T15:35:21+00:00",
+      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem."
     },
     {
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "link": "https://arxiv.org/abs/2612.06345",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a "
+      "title": "California lawmakers push aggressive new AI safety legislation",
+      "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-08T15:08:00+00:00",
+      "summary": "The bill, released at the start of the state\u2019s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parti"
     },
     {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "link": "https://arxiv.org/abs/2612.06351",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator "
+      "title": "South Africa port operator declares Force Majeure after cyberattack",
+      "link": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-08T14:47:00+00:00",
+      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline."
     },
     {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "link": "https://arxiv.org/abs/2612.06375",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may sp"
+      "title": "NYC pension fund says vendor incident exposed member data",
+      "link": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-08T14:41:00+00:00",
+      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang."
     },
     {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "link": "https://arxiv.org/abs/2612.06379",
+      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "link": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-08T14:40:00+00:00",
+      "summary": "Munich Re said it detected and managed cyberattacks targeting \u201cseveral group entities\u201d last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week."
+    },
+    {
+      "title": "The Download: The retro tech revival and AI\u2019s communication problem",
+      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-08T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec"
+    },
+    {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T11:39:46+00:00",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T11:20:18+00:00",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The"
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T10:49:13+00:00",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 i"
+    },
+    {
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-08T09:40:15+00:00",
+      "summary": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100"
+    },
+    {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T08:48:17+00:00",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure "
+    },
+    {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T07:44:42+00:00",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know m"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-08T06:10:57+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active explo"
+    },
+    {
+      "title": "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation",
+      "link": "https://arxiv.org/abs/2612.08172",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08172v1 Announce Type: new Abstract: Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control capabi"
+    },
+    {
+      "title": "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing",
+      "link": "https://arxiv.org/abs/2612.08231",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08231v1 Announce Type: new Abstract: Distributed Internet of Things (IoT) deployments increasingly require cross-domain analytics without transferring sensitive streams to a common administrative authority. Ex"
+    },
+    {
+      "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
+      "link": "https://arxiv.org/abs/2612.08243",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08243v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security oper"
+    },
+    {
+      "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
+      "link": "https://arxiv.org/abs/2612.08262",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08262v1 Announce Type: new Abstract: Supervisory controllers of manufacturing systems increasingly run on networked embedded devices, where a memory read exposes the controller state and, with it, how the cont"
+    },
+    {
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "link": "https://arxiv.org/abs/2612.08340",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08340v1 Announce Type: new Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents a"
+    },
+    {
+      "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
+      "link": "https://arxiv.org/abs/2612.08495",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08495v1 Announce Type: new Abstract: Large audio language models are increasingly specialized through lightweight LoRA adapters that are shared and loaded into trusted base models. This creates a supply-chain "
+    },
+    {
+      "title": "ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs",
+      "link": "https://arxiv.org/abs/2612.08522",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08522v1 Announce Type: new Abstract: As cloud outsourcing becomes increasingly prevalent, Torus Fully Homomorphic Encryption (TFHE) has become an important fully homomorphic encryption (FHE) scheme for protect"
+    },
+    {
+      "title": "Integrating SRAM Physical Unclonable Functions into IEEE C37.118 for Secure Synchrophasor Communication",
+      "link": "https://arxiv.org/abs/2612.08538",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08538v1 Announce Type: new Abstract: Synchrophasor data collected by phasor measurement units (PMUs) support various applications including state estimation, oscillation monitoring, and wide-area protection. H"
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "link": "https://arxiv.org/abs/2612.08011",
       "source": "arXiv cs.AI",
       "category": "research",
       "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing a"
+      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-"
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "link": "https://arxiv.org/abs/2612.08012",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: anothe"
+    },
+    {
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "link": "https://arxiv.org/abs/2612.08013",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to thir"
+    },
+    {
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "link": "https://arxiv.org/abs/2612.08207",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework "
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "link": "https://arxiv.org/abs/2612.08225",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colle"
+    },
+    {
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "link": "https://arxiv.org/abs/2612.08227",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Di"
+    },
+    {
+      "title": "A Common Decomposition of Errors in User Simulation",
+      "link": "https://arxiv.org/abs/2612.08240",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score."
+    },
+    {
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "link": "https://arxiv.org/abs/2612.08245",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing "
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-08T05:00:00+00:00",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams."
     },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -109,14 +309,6 @@
       "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks."
     },
     {
-      "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-      "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-07T20:44:00+00:00",
-      "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts."
-    },
-    {
       "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
       "link": "https://isc.sans.edu/diary/rss/33582",
       "source": "SANS Internet Storm Center",
@@ -139,198 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-07T18:20:28+00:00",
       "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead."
-    },
-    {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T17:50:04+00:00",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to C"
-    },
-    {
-      "title": "UN Refugee Agency says 660,000 impacted by data breach",
-      "link": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-07T16:22:00+00:00",
-      "summary": "A UNHCR spokesperson told Recorded Future News that the data includes \u201cnames, email, employment and other personal details and, for some people, information about their health and the care they received.\u201d"
-    },
-    {
-      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T16:12:42+00:00",
-      "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring"
-    },
-    {
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-07T15:55:18+00:00",
-      "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions."
-    },
-    {
-      "title": "Greece takes tax portal offline amid investigation into cyberattack",
-      "link": "https://therecord.media/greece-tax-portal-myaade-disruption",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-07T14:32:00+00:00",
-      "summary": "Greece\u2019s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens\u2019 personal data was leaked."
-    },
-    {
-      "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
-      "link": "https://therecord.media/reddit-online-safety-uk-fine",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-07T14:30:00+00:00",
-      "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.\u2019s data protection regulator for allegedly failing to protect children from harm."
-    },
-    {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T13:44:30+00:00",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t"
-    },
-    {
-      "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
-      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-07T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heave"
-    },
-    {
-      "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-      "link": "https://therecord.media/lg-energy-cyberattack-factories",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-07T13:00:00+00:00",
-      "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide."
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T12:56:26+00:00",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV"
-    },
-    {
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T11:39:40+00:00",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on "
-    },
-    {
-      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-07T11:21:08+00:00",
-      "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he to"
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T08:28:10+00:00",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and "
-    },
-    {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T06:16:21+00:00",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious Jav"
-    },
-    {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-07T05:42:14+00:00",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "link": "https://isc.sans.edu/diary/rss/33580",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-07T02:15:11+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "link": "https://isc.sans.edu/diary/rss/33578",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-06T21:21:01+00:00",
-      "summary": "A new major Wireshark version was released: version 5."
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected."
-    },
-    {
-      "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-04T20:39:25+00:00",
-      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
-    },
-    {
-      "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-      "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-04T18:59:17+00:00",
-      "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same."
-    },
-    {
-      "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-      "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-04T18:15:04+00:00",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic."
-    },
-    {
-      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-      "link": "https://isc.sans.edu/diary/rss/33576",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-04T17:26:31+00:00",
-      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE"
-    },
-    {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-04T16:25:19+00:00",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
-    },
-    {
-      "title": "Expanding AI access for California\u2019s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
     }
   ]
 }
