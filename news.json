@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:57:36.124612+00:00",
+  "generated_at": "2026-12-09T19:31:25.982429+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,286 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "link": "https://isc.sans.edu/diary/rss/33592",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-09T18:20:17+00:00",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW."
+    },
+    {
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "link": "https://isc.sans.edu/diary/rss/33594",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-09T18:12:08+00:00",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?"
+    },
+    {
+      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "link": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-09T17:30:00+00:00",
+      "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November."
+    },
+    {
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T17:28:54+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point "
+    },
+    {
+      "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-09T16:58:35+00:00",
+      "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents."
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-09T16:00:00+00:00",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-09T15:41:45+00:00",
+      "summary": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking."
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-09T14:54:05+00:00",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201cAI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following mont"
+    },
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T14:54:01+00:00",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with m"
+    },
+    {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T14:27:04+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at wa"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-09T14:22:13+00:00",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe"
+    },
+    {
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "link": "https://therecord.media/japan-cyberattack-political-party",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-09T13:45:00+00:00",
+      "summary": "Japan\u2019s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system."
+    },
+    {
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-09T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world Nianti"
+    },
+    {
+      "title": "Chinese open-weight AI model matches Anthropic\u2019s Mythos at hacking, UK tests find",
+      "link": "https://therecord.media/china-anthropic-mythos-kimi",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-09T13:00:00+00:00",
+      "summary": "A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to"
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T12:40:00+00:00",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discov"
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T11:30:00+00:00",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer t"
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T11:26:24+00:00",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (C"
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T11:07:42+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScr"
+    },
+    {
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-09T07:04:21+00:00",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated "
+    },
+    {
+      "title": "Briber's Paradise: Bribing Digital Identities With Digital Currencies",
+      "link": "https://arxiv.org/abs/2612.11956",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11956v1 Announce Type: new Abstract: Digital identity systems are being deployed at national and supranational scale, with the European Union's Digital Identity Wallet (EUDIW) a prominent example. Alongside cr"
+    },
+    {
+      "title": "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces",
+      "link": "https://arxiv.org/abs/2612.12039",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12039v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in offensive security workflows, where they may need to decide which vulnerability to investigate or exploit first. Prior"
+    },
+    {
+      "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+      "link": "https://arxiv.org/abs/2612.12073",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12073v1 Announce Type: new Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the e"
+    },
+    {
+      "title": "PIDSBench: Towards Solid Ground for Evaluating Provenance-based Intrusion Detection",
+      "link": "https://arxiv.org/abs/2612.12181",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12181v1 Announce Type: new Abstract: Provenance-based intrusion detection has become an active research area in response to Advanced Persistent Threats (APTs). However, current evaluation practices and dataset"
+    },
+    {
+      "title": "Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection",
+      "link": "https://arxiv.org/abs/2612.12274",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12274v1 Announce Type: new Abstract: Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of"
+    },
+    {
+      "title": "Topology-Induced Equilibrium-SAT-Based Post-Quantum Cryptography",
+      "link": "https://arxiv.org/abs/2612.12393",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12393v1 Announce Type: new Abstract: Current post-quantum public-key cryptography (PQC) establishes computational asymmetry by introducing noise or errors or by concealing algebraic or combinatorial structures"
+    },
+    {
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "link": "https://arxiv.org/abs/2612.12436",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12436v1 Announce Type: new Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing def"
+    },
+    {
+      "title": "UsersFirst: A User-Centric Threat Modeling Framework for Privacy Notice and Choice",
+      "link": "https://arxiv.org/abs/2612.12437",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.12437v1 Announce Type: new Abstract: Privacy regulations increasingly require notices and choices that are noticeable, usable, unambiguous, and free of deceptive design, yet existing privacy threat modeling fr"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "link": "https://arxiv.org/abs/2612.11759",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- "
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "link": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenR"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "link": "https://arxiv.org/abs/2612.11766",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be link"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "link": "https://arxiv.org/abs/2612.11771",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the desi"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "link": "https://arxiv.org/abs/2612.11820",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary "
+    },
+    {
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "link": "https://arxiv.org/abs/2612.11826",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the"
+    },
+    {
+      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+      "link": "https://arxiv.org/abs/2612.11856",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical a"
+    },
+    {
+      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+      "link": "https://arxiv.org/abs/2612.11870",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partial"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
       "link": "https://isc.sans.edu/diary/rss/33590",
@@ -37,300 +317,20 @@
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c"
     },
     {
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "link": "https://therecord.media/uk-national-cyber-action-plan",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to "
+    },
+    {
       "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
       "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-08T22:35:06+00:00",
-      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\""
-    },
-    {
-      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-      "link": "https://isc.sans.edu/diary/rss/33588",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-08T22:19:54+00:00",
-      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This"
-    },
-    {
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-08T21:38:32+00:00",
-      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
-    },
-    {
-      "title": "UK unveils rules to ban children under 16 from social media starting in May",
-      "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-08T21:30:00+00:00",
-      "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June."
-    },
-    {
-      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-08T21:19:05+00:00",
-      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day."
-    },
-    {
-      "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-      "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-08T19:23:00+00:00",
-      "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill."
-    },
-    {
-      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-      "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-08T18:37:33+00:00",
-      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal."
-    },
-    {
-      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-      "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-08T18:08:00+00:00",
-      "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did \u2014 their stolen information included salary information and retirement fund names."
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-08T18:00:00+00:00",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-08T17:00:00+00:00",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company\u2014a spinout from Niantic, which created the hu"
-    },
-    {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T16:41:03+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tri"
-    },
-    {
-      "title": "Energy Systems for the Future",
-      "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-08T15:54:39+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-      "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-08T15:45:00+00:00",
-      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx \u2014 its flagship smart farming and autonomous system \u2014 since November."
-    },
-    {
-      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-      "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-08T15:35:21+00:00",
-      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem."
-    },
-    {
-      "title": "California lawmakers push aggressive new AI safety legislation",
-      "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-08T15:08:00+00:00",
-      "summary": "The bill, released at the start of the state\u2019s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parti"
-    },
-    {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T13:31:48+00:00",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ong"
-    },
-    {
-      "title": "The Download: The retro tech revival and AI\u2019s communication problem",
-      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-08T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tec"
-    },
-    {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T12:50:20+00:00",
-      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to "
-    },
-    {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T11:39:46+00:00",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to"
-    },
-    {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T11:20:18+00:00",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The"
-    },
-    {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T10:49:13+00:00",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 i"
-    },
-    {
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-08T09:40:15+00:00",
-      "summary": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100"
-    },
-    {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T08:48:17+00:00",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure "
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
-    },
-    {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-08T07:44:42+00:00",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know m"
-    },
-    {
-      "title": "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation",
-      "link": "https://arxiv.org/abs/2612.08172",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08172v1 Announce Type: new Abstract: Modern digital substations increasingly integrate information and communication technologies (ICT) and cyber-physical systems (CPS) to enhance monitoring and control capabi"
-    },
-    {
-      "title": "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing",
-      "link": "https://arxiv.org/abs/2612.08231",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08231v1 Announce Type: new Abstract: Distributed Internet of Things (IoT) deployments increasingly require cross-domain analytics without transferring sensitive streams to a common administrative authority. Ex"
-    },
-    {
-      "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
-      "link": "https://arxiv.org/abs/2612.08243",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08243v1 Announce Type: new Abstract: Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security oper"
-    },
-    {
-      "title": "Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption",
-      "link": "https://arxiv.org/abs/2612.08262",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08262v1 Announce Type: new Abstract: Supervisory controllers of manufacturing systems increasingly run on networked embedded devices, where a memory read exposes the controller state and, with it, how the cont"
-    },
-    {
-      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-      "link": "https://arxiv.org/abs/2612.08340",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08340v1 Announce Type: new Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents a"
-    },
-    {
-      "title": "Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models",
-      "link": "https://arxiv.org/abs/2612.08495",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08495v1 Announce Type: new Abstract: Large audio language models are increasingly specialized through lightweight LoRA adapters that are shared and loaded into trusted base models. This creates a supply-chain "
-    },
-    {
-      "title": "ResiliTFHE: A Resilient Framework for Torus Fully Homomorphic Encryption Evaluation on CPUs",
-      "link": "https://arxiv.org/abs/2612.08522",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08522v1 Announce Type: new Abstract: As cloud outsourcing becomes increasingly prevalent, Torus Fully Homomorphic Encryption (TFHE) has become an important fully homomorphic encryption (FHE) scheme for protect"
-    },
-    {
-      "title": "Integrating SRAM Physical Unclonable Functions into IEEE C37.118 for Secure Synchrophasor Communication",
-      "link": "https://arxiv.org/abs/2612.08538",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08538v1 Announce Type: new Abstract: Synchrophasor data collected by phasor measurement units (PMUs) support various applications including state estimation, oscillation monitoring, and wide-area protection. H"
-    },
-    {
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "link": "https://arxiv.org/abs/2612.08011",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-"
-    },
-    {
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "link": "https://arxiv.org/abs/2612.08012",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: anothe"
-    },
-    {
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "link": "https://arxiv.org/abs/2612.08013",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to thir"
-    },
-    {
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "link": "https://arxiv.org/abs/2612.08207",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-08T05:00:00+00:00",
-      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework "
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\""
     }
   ]
 }
