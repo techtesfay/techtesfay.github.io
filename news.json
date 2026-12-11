@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:53:18.864769+00:00",
+  "generated_at": "2026-12-11T22:32:26.796373+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,324 +13,324 @@
   ],
   "items": [
     {
-      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-      "link": "https://isc.sans.edu/diary/rss/33606",
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-11T21:22:00+00:00",
+      "summary": "The report focuses on the agency\u2019s Continuous Diagnostics and Mitigation (CDM) program, which provides \u201ccontinuous monitoring, diagnostic and mitigation tools to strengthen the security posture\u201d of covered federal agenci"
+    },
+    {
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-11T21:13:30+00:00",
+      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
+    },
+    {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-11T21:02:00+00:00",
+      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them."
+    },
+    {
+      "title": "Think tank rejects idea of Cyber Force, saying it would \u2018create new seams\u2019",
+      "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-11T19:44:00+00:00",
+      "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\""
+    },
+    {
+      "title": "Introducing GPT\u20116.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-11T19:00:00+00:00",
+      "summary": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "link": "https://isc.sans.edu/diary/rss/33616",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-12-11T02:00:03+00:00",
-      "summary": ""
+      "published": "2026-12-11T18:57:58+00:00",
+      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues hav"
+    },
+    {
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-11T18:55:00+00:00",
+      "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday."
+    },
+    {
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-11T18:26:41+00:00",
+      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat."
+    },
+    {
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-11T18:24:17+00:00",
+      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-11T18:23:07+00:00",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a "
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-11T16:41:37+00:00",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f"
+    },
+    {
+      "title": "Vulnerabilities in six countries\u2019 immigration systems allow broad access to passports",
+      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-11T16:28:00+00:00",
+      "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports."
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-11T13:37:18+00:00",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV"
+    },
+    {
+      "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+      "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-11T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping. Artificial intelli"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "published": "2026-12-11T13:07:34+00:00",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. "
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-11T12:40:00+00:00",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac"
     },
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
       "link": "https://isc.sans.edu/diary/rss/33604",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-12-11T00:05:04+00:00",
+      "published": "2026-12-11T12:37:07+00:00",
       "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013,"
     },
     {
-      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33602",
+      "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+      "link": "https://isc.sans.edu/diary/rss/33608",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-12-11T00:04:25+00:00",
-      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary."
+      "published": "2026-12-11T12:00:14+00:00",
+      "summary": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my t"
     },
     {
-      "title": "Researchers find novel Paragon spyware allowing unique \u2018persistent\u2019 snooping",
-      "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-10T22:01:00+00:00",
-      "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain."
-    },
-    {
-      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-10T21:43:49+00:00",
-      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond."
-    },
-    {
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-10T20:38:29+00:00",
-      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns."
-    },
-    {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33600",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-10T20:25:34+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-10T19:38:50+00:00",
-      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn."
-    },
-    {
-      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-      "link": "https://therecord.media/national-cyber-director-trump",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-10T18:45:00+00:00",
-      "summary": "President Donald Trump\u2019s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce."
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-10T18:44:25+00:00",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas"
+      "published": "2026-12-11T12:00:03+00:00",
+      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported."
     },
     {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T18:18:28+00:00",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T18:07:02+00:00",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help"
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T17:43:18+00:00",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th"
-    },
-    {
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-10T17:09:00+00:00",
-      "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year."
-    },
-    {
-      "title": "Emperador Ransomware Attack Spills From One Company to Another",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-10T16:33:02+00:00",
-      "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack."
-    },
-    {
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T16:23:21+00:00",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-10T15:00:00+00:00",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-      "title": "Nestl\u00e9 confirms data breach after two hacking groups claim responsibility",
-      "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-10T14:21:00+00:00",
-      "summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestl\u00e9. The Swiss company confirmed a data breach but did not offer more specifics."
-    },
-    {
-      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-      "link": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-10T14:10:00+00:00",
-      "summary": "The company\u2019s CEO said at a press conference that there is no timeframe for when systems will be restored."
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T14:00:57+00:00",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142"
-    },
-    {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-10T14:00:00+00:00",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-    },
-    {
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
       "source": "MIT Technology Review",
       "category": "ai",
-      "published": "2026-12-10T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it\u2019s on track In April 2"
+      "published": "2026-12-11T10:00:00+00:00",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It\u2019s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your a"
     },
     {
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-10T12:00:00+00:00",
-      "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users."
-    },
-    {
-      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-10T11:20:00+00:00",
-      "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps."
-    },
-    {
-      "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
-      "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-10T11:19:29+00:00",
-      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitde"
-    },
-    {
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "title": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
       "source": "MIT Technology Review",
       "category": "ai",
-      "published": "2026-12-10T11:00:00+00:00",
-      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won\u2019t need all the g"
+      "published": "2026-12-11T10:00:00+00:00",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That\u2019s the "
     },
     {
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-10T10:45:54+00:00",
-      "summary": "Microsoft ha\u0219 disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake C"
+      "published": "2026-12-11T09:19:37+00:00",
+      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T"
     },
     {
-      "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33598",
-      "source": "SANS Internet Storm Center",
+      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-10T10:35:11+00:00",
-      "summary": ""
+      "published": "2026-12-11T08:13:21+00:00",
+      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its"
     },
     {
-      "title": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
-      "link": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-10T10:00:00+00:00",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027? Join MIT Technology Review executive editor Niall Firth"
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-11T07:19:57+00:00",
+      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester"
     },
     {
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-11T07:06:30+00:00",
+      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product "
     },
     {
-      "title": "Into a Darker Forest: Unveiling and Quantifying Sandwich Attacks on Solana",
-      "link": "https://arxiv.org/abs/2612.13805",
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "link": "https://arxiv.org/abs/2612.15592",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13805v1 Announce Type: new Abstract: Among various Maximal Extractable Value (MEV) activities, sandwich attacks are widely regarded as particularly harmful, as attackers profit directly at the expense of their"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15592v1 Announce Type: new Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misuse but also disrupt legitimate tas"
     },
     {
-      "title": "Adversarial Anti-Forensics Against ML-Enabled NSFW Detection in Digital Forensic Triage: Poisoning and Evasion Attacks on IPED",
-      "link": "https://arxiv.org/abs/2612.13806",
+      "title": "Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks",
+      "link": "https://arxiv.org/abs/2612.15615",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13806v1 Announce Type: new Abstract: Automated digital forensic triage helps examiners prioritize files for review when investigations involve large volumes of data. When an image classifier fails to flag a po"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15615v1 Announce Type: new Abstract: Backdoor attacks threaten deep neural networks by inducing targeted misclassifications while preserving benign performance. As defenses against such attacks advance, extens"
     },
     {
-      "title": "AMISecOnto: An Ontology-Driven Framework for NIS2-Aligned Cybersecurity Analysis in Academic Management Information Systems",
-      "link": "https://arxiv.org/abs/2612.13916",
+      "title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
+      "link": "https://arxiv.org/abs/2612.15633",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13916v1 Announce Type: new Abstract: Academic management information systems (AMIS) hold critical institutional data and, since some European Member States have extended the NIS2 Directive to education, these "
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15633v1 Announce Type: new Abstract: Document-level access control may authorize retrieval while exposing information beyond a recipient's permissions, as access decisions apply to entire documents rather than"
     },
     {
-      "title": "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity",
-      "link": "https://arxiv.org/abs/2612.13972",
+      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+      "link": "https://arxiv.org/abs/2612.15715",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13972v1 Announce Type: new Abstract: Internet-of-Things (IoT) operators rarely share network traffic, so an intrusion detector must either transfer from other sites or be learned jointly without pooling record"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15715v1 Announce Type: new Abstract: Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, an"
     },
     {
-      "title": "A Historical Evaluation of Main Memory Acquisition across Two Generations of Hardware and Software",
-      "link": "https://arxiv.org/abs/2612.14015",
+      "title": "On Compressed Bitstream Collisions in Neural Image Compression",
+      "link": "https://arxiv.org/abs/2612.15741",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.14015v1 Announce Type: new Abstract: The acquisition of volatile main memory on desktop or server systems is a standard procedure in the context of digital forensics and threat hunting. In 2016, Gruhn and Frei"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15741v1 Announce Type: new Abstract: Neural Image Compression (NIC) has emerged as a promising alternative to traditional codecs due to its strong performance. However, the robustness and security of NIC model"
     },
     {
-      "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
-      "link": "https://arxiv.org/abs/2612.14080",
+      "title": "Application-Independent Circuits Protection Against Website Fingerprinting",
+      "link": "https://arxiv.org/abs/2612.15765",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.14080v1 Announce Type: new Abstract: AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an age"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15765v1 Announce Type: new Abstract: Modern website fingerprinting (WF) classifiers can infer the websites users visit with high accuracy. Recent work argues that WF defenses belong in the host network stack, "
     },
     {
-      "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
-      "link": "https://arxiv.org/abs/2612.14107",
+      "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
+      "link": "https://arxiv.org/abs/2612.15812",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.14107v1 Announce Type: new Abstract: LLM agents write files, run shells, and send requests with their user's authority, yet follow instructions that attackers can plant in web pages, tool descriptions, and fil"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15812v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal complianc"
     },
     {
-      "title": "Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control",
-      "link": "https://arxiv.org/abs/2612.14289",
+      "title": "A Protocol-Based XAI Framework for 5G Intrusion Detection",
+      "link": "https://arxiv.org/abs/2612.15844",
       "source": "arXiv cs.CR",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.14289v1 Announce Type: new Abstract: Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action hu"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15844v1 Announce Type: new Abstract: Machine learning intrusion detection in 5G networks needs explanations that analysts can trust. This work proposes an XAI framework based on interventional TreeSHAP in whic"
     },
     {
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "link": "https://arxiv.org/abs/2612.13797",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "link": "https://arxiv.org/abs/2612.15599",
       "source": "arXiv cs.AI",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limite"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates man"
     },
     {
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "link": "https://arxiv.org/abs/2612.13798",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "link": "https://arxiv.org/abs/2612.15625",
       "source": "arXiv cs.AI",
       "category": "research",
-      "published": "2026-12-10T05:00:00+00:00",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a res"
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending the"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, onl"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "link": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Prop"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "link": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel "
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "link": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "link": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-11T05:00:00+00:00",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated"
     }
   ]
 }
