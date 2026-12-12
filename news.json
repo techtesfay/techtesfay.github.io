@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:32:26.796373+00:00",
+  "generated_at": "2026-12-12T12:40:49.134265+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,94 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-12T10:53:27+00:00",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-12T10:10:06+00:00",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-12T09:44:28+00:00",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft "
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "link": "https://arxiv.org/abs/2612.15599",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates man"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "link": "https://arxiv.org/abs/2612.15625",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending the"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, onl"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "link": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Prop"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "link": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel "
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "link": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "link": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated"
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "link": "https://arxiv.org/abs/2612.15861",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-12T05:00:00+00:00",
+      "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment support"
+    },
     {
       "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
       "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -189,148 +277,60 @@
       "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T"
     },
     {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
+      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "link": "https://isc.sans.edu/diary/rss/33606",
+      "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-12-11T08:13:21+00:00",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its"
+      "published": "2026-12-11T02:00:03+00:00",
+      "summary": ""
     },
     {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "link": "https://isc.sans.edu/diary/rss/33602",
+      "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
-      "published": "2026-12-11T07:19:57+00:00",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester"
+      "published": "2026-12-11T00:04:25+00:00",
+      "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary."
     },
     {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-11T00:00:00+00:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "source": "Dark Reading",
       "category": "cybersecurity",
-      "published": "2026-12-11T07:06:30+00:00",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product "
+      "published": "2026-12-10T21:43:49+00:00",
+      "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond."
     },
     {
-      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
-      "link": "https://arxiv.org/abs/2612.15592",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15592v1 Announce Type: new Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misuse but also disrupt legitimate tas"
+      "title": "Who Knew DNA Could Secure Data Storage?",
+      "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-10T20:38:29+00:00",
+      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns."
     },
     {
-      "title": "Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks",
-      "link": "https://arxiv.org/abs/2612.15615",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15615v1 Announce Type: new Abstract: Backdoor attacks threaten deep neural networks by inducing targeted misclassifications while preserving benign performance. As defenses against such attacks advance, extens"
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+      "link": "https://isc.sans.edu/diary/rss/33600",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-10T20:25:34+00:00",
+      "summary": ""
     },
     {
-      "title": "When Correct Access Control Over-Delivers: A Case Study on Measuring Information-Type Exposure in LLM-Based Document Retrieval",
-      "link": "https://arxiv.org/abs/2612.15633",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15633v1 Announce Type: new Abstract: Document-level access control may authorize retrieval while exposing information beyond a recipient's permissions, as access decisions apply to entire documents rather than"
-    },
-    {
-      "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
-      "link": "https://arxiv.org/abs/2612.15715",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15715v1 Announce Type: new Abstract: Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, an"
-    },
-    {
-      "title": "On Compressed Bitstream Collisions in Neural Image Compression",
-      "link": "https://arxiv.org/abs/2612.15741",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15741v1 Announce Type: new Abstract: Neural Image Compression (NIC) has emerged as a promising alternative to traditional codecs due to its strong performance. However, the robustness and security of NIC model"
-    },
-    {
-      "title": "Application-Independent Circuits Protection Against Website Fingerprinting",
-      "link": "https://arxiv.org/abs/2612.15765",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15765v1 Announce Type: new Abstract: Modern website fingerprinting (WF) classifiers can infer the websites users visit with high accuracy. Recent work argues that WF defenses belong in the host network stack, "
-    },
-    {
-      "title": "Forget Me, Forget Them: Hijacking Unlearning in Multimodal LLMs with Adversarial Images",
-      "link": "https://arxiv.org/abs/2612.15812",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15812v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) often memorize private or copyrighted content from their training data, which may need to be removed for privacy or legal complianc"
-    },
-    {
-      "title": "A Protocol-Based XAI Framework for 5G Intrusion Detection",
-      "link": "https://arxiv.org/abs/2612.15844",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15844v1 Announce Type: new Abstract: Machine learning intrusion detection in 5G networks needs explanations that analysts can trust. This work proposes an XAI framework based on interventional TreeSHAP in whic"
-    },
-    {
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "link": "https://arxiv.org/abs/2612.15599",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates man"
-    },
-    {
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "link": "https://arxiv.org/abs/2612.15625",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending the"
-    },
-    {
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "link": "https://arxiv.org/abs/2612.15631",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, onl"
-    },
-    {
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "link": "https://arxiv.org/abs/2612.15677",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Prop"
-    },
-    {
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "link": "https://arxiv.org/abs/2612.15697",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel "
-    },
-    {
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "link": "https://arxiv.org/abs/2612.15820",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial"
-    },
-    {
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "link": "https://arxiv.org/abs/2612.15841",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-11T05:00:00+00:00",
-      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated"
+      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+      "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-10T19:38:50+00:00",
+      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn."
     }
   ]
 }
