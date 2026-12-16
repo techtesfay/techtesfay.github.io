@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:12:08.167605+00:00",
+  "generated_at": "2026-12-16T20:29:23.237898+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,20 +13,172 @@
   ],
   "items": [
     {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-16T06:26:32+00:00",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl"
+      "published": "2026-12-16T19:26:51+00:00",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde"
     },
     {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "title": "States sue AI giants to halt development of new models",
+      "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T18:54:00+00:00",
+      "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their"
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-16T05:46:48+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing"
+      "published": "2026-12-16T18:49:03+00:00",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc"
+    },
+    {
+      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T17:24:00+00:00",
+      "summary": "On Tuesday night, officials with Douglas County and the city of Omaha \u2014 the county seat \u2014 said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack."
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T17:00:55+00:00",
+      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps"
+    },
+    {
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T16:56:17+00:00",
+      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed "
+    },
+    {
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-16T15:48:55+00:00",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
+    },
+    {
+      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
+      "link": "https://isc.sans.edu/diary/rss/33632",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-16T15:38:20+00:00",
+      "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes be"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T15:16:11+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion"
+    },
+    {
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-16T14:46:24+00:00",
+      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
+    },
+    {
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+      "link": "https://therecord.media/czech-republic-cyberattack-babis",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T14:45:00+00:00",
+      "summary": "Czech Prime Minister Andrej Babi\u0161 said a cyberattack last week on the country's Interior Ministry was a \u201csystemic failure\u201d that could have inflicted major damage."
+    },
+    {
+      "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-16T14:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-16T14:00:00+00:00",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That\u2019s the headline finding from the latest yearly review pu"
+    },
+    {
+      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T13:30:00+00:00",
+      "summary": "Britain\u2019s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people \u2014 including children\u2019s mental health records, ge"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-16T13:30:00+00:00",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-16T13:00:00+00:00",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p"
+    },
+    {
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T12:54:08+00:00",
+      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of th"
+    },
+    {
+      "title": "Rebuild the planet",
+      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T11:46:04+00:00",
+      "summary": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and "
+    },
+    {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-16T11:24:34+00:00",
+      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil"
+    },
+    {
+      "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+      "link": "https://therecord.media/nemesiis-autohunt",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T11:02:00+00:00",
+      "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday."
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology"
     },
     {
       "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection",
@@ -173,164 +325,12 @@
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the"
     },
     {
-      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33628",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-16T00:11:40+00:00",
-      "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket."
-    },
-    {
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-15T22:27:20+00:00",
-      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-15T22:06:45+00:00",
-      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-15T21:06:58+00:00",
-      "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
-    },
-    {
-      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-      "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-15T19:31:00+00:00",
-      "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar."
-    },
-    {
-      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-      "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-15T18:26:00+00:00",
-      "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational an"
-    },
-    {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-    },
-    {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-15T17:46:26+00:00",
-      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
-    },
-    {
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T16:22:43+00:00",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant "
-    },
-    {
-      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-      "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-15T16:11:00+00:00",
-      "summary": "A report to the SEC by RadNet lists three incidents in October, November and December \u2014 each of which likely exposed patient data."
-    },
-    {
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T16:10:25+00:00",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.8"
-    },
-    {
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T14:27:17+00:00",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H"
-    },
-    {
-      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-      "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-15T14:05:00+00:00",
-      "summary": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials."
-    },
-    {
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "link": "https://isc.sans.edu/diary/rss/33626",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-15T13:33:19+00:00",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
-    },
-    {
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-15T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, direct"
-    },
-    {
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
       "source": "Dark Reading",
       "category": "cybersecurity",
-      "published": "2026-12-15T13:00:00+00:00",
+      "published": "2026-12-16T01:00:00+00:00",
       "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations."
-    },
-    {
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T12:40:00+00:00",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN\u2019s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important "
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T12:35:00+00:00",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc"
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-15T11:00:00+00:00",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris"
     }
   ]
 }
