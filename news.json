@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:39:12.789449+00:00",
+  "generated_at": "2026-12-17T21:34:07.495518+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,46 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T19:48:21+00:00",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's"
+    },
+    {
+      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T19:33:00+00:00",
+      "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than gove"
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T18:55:47+00:00",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo"
+    },
+    {
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-17T18:30:17+00:00",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally "
+    },
+    {
+      "title": "Canada\u2019s Alberta province says citizen data stolen during cyberattack",
+      "link": "https://therecord.media/canada-alberta-cyberattack-data",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T17:45:00+00:00",
+      "summary": "More than five million residents of Canada\u2019s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information."
+    },
     {
       "title": "Global post-election report",
       "link": "https://openai.com/index/global-post-election-report",
@@ -69,14 +109,6 @@
       "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human "
     },
     {
-      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-      "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-17T14:15:00+00:00",
-      "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55"
-    },
-    {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
       "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
       "source": "The Hacker News",
@@ -91,14 +123,6 @@
       "category": "ai",
       "published": "2026-12-17T13:10:00+00:00",
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The"
-    },
-    {
-      "title": "Germany commandeers Android malware to alert victims to device infections",
-      "link": "https://therecord.media/germany-android-malware-infection",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-17T13:00:00+00:00",
-      "summary": "Germany\u2019s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infe"
     },
     {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -125,14 +149,6 @@
       "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
     },
     {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T11:30:39+00:00",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem"
-    },
-    {
       "title": "Why is the world so worried about China\u2019s control of rare earths?",
       "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "source": "MIT Technology Review",
@@ -147,14 +163,6 @@
       "category": "ai",
       "published": "2026-12-17T09:40:09+00:00",
       "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T08:47:35+00:00",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2"
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -323,14 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-16T20:38:20+00:00",
       "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
-    },
-    {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-16T15:48:55+00:00",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
     }
   ]
 }
