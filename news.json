@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:59:07.832072+00:00",
+  "generated_at": "2026-12-17T17:39:12.789449+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,6 +13,110 @@
   ],
   "items": [
     {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+      "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:59:00+00:00",
+      "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year."
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:55:00+00:00",
+      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:49:19+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence "
+    },
+    {
+      "title": "Google agrees to $1 billion fine for requiring AI search for children",
+      "link": "https://therecord.media/google-ai-overview-ftc",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:30:00+00:00",
+      "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission."
+    },
+    {
+      "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+      "link": "https://therecord.media/belarus-silver-fox-china-malware",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:28:00+00:00",
+      "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia."
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:24:20+00:00",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human "
+    },
+    {
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T14:15:00+00:00",
+      "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55"
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T13:51:19+00:00",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'"
+    },
+    {
+      "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-17T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The"
+    },
+    {
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "link": "https://therecord.media/germany-android-malware-infection",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T13:00:00+00:00",
+      "summary": "Germany\u2019s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infe"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T12:57:41+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis"
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T12:40:00+00:00",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl"
+    },
+    {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
       "link": "https://isc.sans.edu/diary/rss/33596",
       "source": "SANS Internet Storm Center",
@@ -21,20 +125,20 @@
       "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
     },
     {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T11:30:39+00:00",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem"
+    },
+    {
       "title": "Why is the world so worried about China\u2019s control of rare earths?",
       "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-17T11:00:00+00:00",
       "summary": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That\u2019s right"
-    },
-    {
-      "title": "Scammers deploy new Android and iOS malware to target victims\u2019 crypto savings",
-      "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-17T10:00:00+00:00",
-      "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx."
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
@@ -53,52 +157,12 @@
       "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2"
     },
     {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T08:36:28+00:00",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt"
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T08:30:11+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia"
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T08:01:26+00:00",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar"
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T07:14:15+00:00",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont"
-    },
-    {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-17T06:00:00+00:00",
       "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
-    },
-    {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-17T05:16:22+00:00",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G"
     },
     {
       "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
@@ -237,14 +301,6 @@
       "summary": ""
     },
     {
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using A"
-    },
-    {
       "title": "PerfectTed is making AI everyone\u2019s advantage",
       "link": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI News",
@@ -261,30 +317,6 @@
       "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
     },
     {
-      "title": "Warner plans AI focus as Senate Intel Committee chair",
-      "link": "https://therecord.media/warner-senate-intelligence-ai",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T21:00:00+00:00",
-      "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture t"
-    },
-    {
-      "title": "CISA, cyber researchers warn of ransomware gangs using \u2018NemesIIS\u2019 bug",
-      "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T20:52:00+00:00",
-      "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
-    },
-    {
-      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-      "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T20:43:00+00:00",
-      "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
-    },
-    {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
       "source": "Dark Reading",
@@ -293,44 +325,12 @@
       "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
     },
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T19:26:51+00:00",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T18:49:03+00:00",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc"
-    },
-    {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-16T15:48:55+00:00",
       "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-16T15:38:20+00:00",
-      "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes be"
-    },
-    {
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-16T14:46:24+00:00",
-      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
     }
   ]
 }
