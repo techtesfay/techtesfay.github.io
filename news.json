@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:41:25.875243+00:00",
+  "generated_at": "2026-12-17T11:59:07.832072+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,12 +13,244 @@
   ],
   "items": [
     {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
+      "link": "https://isc.sans.edu/diary/rss/33596",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-17T11:41:08+00:00",
+      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
+    },
+    {
+      "title": "Why is the world so worried about China\u2019s control of rare earths?",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-17T11:00:00+00:00",
+      "summary": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That\u2019s right"
+    },
+    {
+      "title": "Scammers deploy new Android and iOS malware to target victims\u2019 crypto savings",
+      "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx."
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-17T09:40:09+00:00",
+      "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
+    },
+    {
+      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T08:47:35+00:00",
+      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2"
+    },
+    {
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T08:36:28+00:00",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt"
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T08:30:11+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T08:01:26+00:00",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar"
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T07:14:15+00:00",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont"
+    },
+    {
+      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-17T06:00:00+00:00",
+      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
+    },
+    {
+      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-17T05:16:22+00:00",
+      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G"
+    },
+    {
+      "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+      "link": "https://arxiv.org/abs/2612.25271",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25271v1 Announce Type: new Abstract: A vision-language model reading a document is routinely handed a localisation hint - a bounding box from an OCR or layout model upstream, or from an annotator - and treats "
+    },
+    {
+      "title": "Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image Diffusion Models",
+      "link": "https://arxiv.org/abs/2612.25377",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25377v1 Announce Type: new Abstract: Text-to-image (T2I) diffusion models are widely used to generate high-quality images but remain vulnerable to backdoor attacks. Attackers can inject backdoors into the text"
+    },
+    {
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "link": "https://arxiv.org/abs/2612.25397",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25397v1 Announce Type: new Abstract: Agents call tools through the Model Context Protocol, and many hosts remember a user's approval under the tool's name. A server can later change what the tool accepts but k"
+    },
+    {
+      "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
+      "link": "https://arxiv.org/abs/2612.25435",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25435v1 Announce Type: new Abstract: AI agents increasingly interact with critical systems through tool calls, yet existing authorization mechanisms often rely on transferable bearer tokens, operation-level pe"
+    },
+    {
+      "title": "Who Holds the Guardrails? Measuring Safety-Control Provenance in Publicly Exposed Generative AI",
+      "link": "https://arxiv.org/abs/2612.25447",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25447v1 Announce Type: new Abstract: Most child-safety evaluations focus on provider-managed AI services. We instead study publicly reachable, unauthenticated self-hosted deployments, where model weights, syst"
+    },
+    {
+      "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
+      "link": "https://arxiv.org/abs/2612.25451",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25451v1 Announce Type: new Abstract: Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals. W"
+    },
+    {
+      "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+      "link": "https://arxiv.org/abs/2612.25475",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25475v1 Announce Type: new Abstract: Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We "
+    },
+    {
+      "title": "Lost in Traversals: Uncontrolled Resource Consumption in the Wild",
+      "link": "https://arxiv.org/abs/2612.25497",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25497v1 Announce Type: new Abstract: Small structured inputs can exhaust the resources of the applications that load them. Deep nesting consumes stack space, while shared references cause repeated work. Declar"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "link": "https://arxiv.org/abs/2612.25152",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "link": "https://arxiv.org/abs/2612.25160",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimina"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "link": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance rem"
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "link": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such crit"
+    },
+    {
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "link": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive "
+    },
+    {
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "link": "https://arxiv.org/abs/2612.25247",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existi"
+    },
+    {
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "link": "https://arxiv.org/abs/2612.25282",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less m"
+    },
+    {
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "link": "https://arxiv.org/abs/2612.25352",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 202"
+    },
+    {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
       "link": "https://isc.sans.edu/diary/rss/33634",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-17T02:55:12+00:00",
       "summary": ""
+    },
+    {
+      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+      "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using A"
+    },
+    {
+      "title": "PerfectTed is making AI everyone\u2019s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
     },
     {
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -69,44 +301,12 @@
       "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde"
     },
     {
-      "title": "States sue AI giants to halt development of new models",
-      "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T18:54:00+00:00",
-      "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their"
-    },
-    {
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
       "published": "2026-12-16T18:49:03+00:00",
       "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc"
-    },
-    {
-      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-      "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T17:24:00+00:00",
-      "summary": "On Tuesday night, officials with Douglas County and the city of Omaha \u2014 the county seat \u2014 said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack."
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T17:00:55+00:00",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T16:56:17+00:00",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed "
     },
     {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -125,212 +325,12 @@
       "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes be"
     },
     {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T15:16:11+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion"
-    },
-    {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
       "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-16T14:46:24+00:00",
       "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
-    },
-    {
-      "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
-      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-16T14:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never be"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-16T14:00:00+00:00",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That\u2019s the headline finding from the latest yearly review pu"
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-16T13:30:00+00:00",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-16T13:00:00+00:00",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p"
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T12:54:08+00:00",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of th"
-    },
-    {
-      "title": "Rebuild the planet",
-      "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T11:46:04+00:00",
-      "summary": "For the last twelve months, I\u2019ve worried that I was overestimating how fast this would change. Every time I looked back, I\u2019d underestimated it. I hope I\u2019m not making that mistake again right now. Every single person and "
-    },
-    {
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-16T11:24:34+00:00",
-      "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil"
-    },
-    {
-      "title": "Introducing AI @ Work",
-      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-16T10:00:00+00:00",
-      "summary": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology"
-    },
-    {
-      "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection",
-      "link": "https://arxiv.org/abs/2612.23078",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23078v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated remarkable capabilities, yet are vulnerable to generating harmful content, particularly when exposed to implicit malicious pr"
-    },
-    {
-      "title": "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs",
-      "link": "https://arxiv.org/abs/2612.23082",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23082v1 Announce Type: new Abstract: Large language models (LLMs) are vulnerable to backdoor attacks that associate hidden triggers with attacker-specified behavior. Existing backdoor scanning and trigger inve"
-    },
-    {
-      "title": "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw",
-      "link": "https://arxiv.org/abs/2612.23098",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23098v1 Announce Type: new Abstract: Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, "
-    },
-    {
-      "title": "VulDelta: Difference-Centric Pairwise Vulnerability Detection via Joint Role Attribution",
-      "link": "https://arxiv.org/abs/2612.23102",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23102v1 Announce Type: new Abstract: Paired vulnerability detection asks which of two highly similar code snippets is vulnerable andwhich ispatched.Existing detectors fail for three reasons:independent scoring"
-    },
-    {
-      "title": "VulRef: Historical Fixes as References Help LLMs Tell Vulnerable Code from Its Patch",
-      "link": "https://arxiv.org/abs/2612.23103",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23103v1 Announce Type: new Abstract: Large language models (LLMs)often fail to dis-tinguish vulnerable functions from their patched versions. On 435 Prime Vul test pairs, Qwen3.8-Max with chain-of-thought prom"
-    },
-    {
-      "title": "The Deepfake Hydra: An empirical audit of open-weights deepfake models post-takedown",
-      "link": "https://arxiv.org/abs/2612.23104",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23104v1 Announce Type: new Abstract: In May 2025 tens of thousands of downloadable model weights designed to generate images of specific identifiable people, mostly women, were removed by the Civitai platform."
-    },
-    {
-      "title": "Would It Say That About Any System? Swap Tests Expose Generic Credit in LLM Threat-Model Evaluation",
-      "link": "https://arxiv.org/abs/2612.23106",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23106v1 Announce Type: new Abstract: LLM threat-modelling tools are usually scored by coverage: the fraction of an expert's threat list that the model reproduces, as decided by an LLM judge. Coverage cannot te"
-    },
-    {
-      "title": "Evidence-Bound Is Not Evidence-Sufficient: Quote-Gated Findings and In-Code Scope Enforcement in an LLM Security-Testing Agent",
-      "link": "https://arxiv.org/abs/2612.23195",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23195v1 Announce Type: new Abstract: Agents built on large language models (LLMs) now run security tools against live systems. Their safeguards usually live in the prompt, so the model is trusted to stay in sc"
-    },
-    {
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "link": "https://arxiv.org/abs/2612.22966",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not be"
-    },
-    {
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "link": "https://arxiv.org/abs/2612.22969",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with cand"
-    },
-    {
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "link": "https://arxiv.org/abs/2612.22981",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone "
-    },
-    {
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "link": "https://arxiv.org/abs/2612.22994",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically us"
-    },
-    {
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "link": "https://arxiv.org/abs/2612.22997",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are "
-    },
-    {
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "link": "https://arxiv.org/abs/2612.23011",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check."
-    },
-    {
-      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-      "link": "https://arxiv.org/abs/2612.23020",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in "
-    },
-    {
-      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "link": "https://arxiv.org/abs/2612.23041",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-16T05:00:00+00:00",
-      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does n"
     }
   ]
 }
