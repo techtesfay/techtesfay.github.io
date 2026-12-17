@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:29:23.237898+00:00",
+  "generated_at": "2026-12-17T03:41:25.875243+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,54 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+      "link": "https://isc.sans.edu/diary/rss/33634",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-17T02:55:12+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-16T22:23:17+00:00",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+    },
+    {
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "link": "https://therecord.media/warner-senate-intelligence-ai",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T21:00:00+00:00",
+      "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture t"
+    },
+    {
+      "title": "CISA, cyber researchers warn of ransomware gangs using \u2018NemesIIS\u2019 bug",
+      "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T20:52:00+00:00",
+      "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug."
+    },
+    {
+      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-16T20:43:00+00:00",
+      "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said."
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-16T20:38:20+00:00",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
+    },
     {
       "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
       "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
@@ -93,14 +141,6 @@
       "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
     },
     {
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-      "link": "https://therecord.media/czech-republic-cyberattack-babis",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T14:45:00+00:00",
-      "summary": "Czech Prime Minister Andrej Babi\u0161 said a cyberattack last week on the country's Interior Ministry was a \u201csystemic failure\u201d that could have inflicted major damage."
-    },
-    {
       "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
       "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
       "source": "MIT Technology Review",
@@ -115,14 +155,6 @@
       "category": "ai",
       "published": "2026-12-16T14:00:00+00:00",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That\u2019s the headline finding from the latest yearly review pu"
-    },
-    {
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-      "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T13:30:00+00:00",
-      "summary": "Britain\u2019s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people \u2014 including children\u2019s mental health records, ge"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
@@ -163,14 +195,6 @@
       "category": "cybersecurity",
       "published": "2026-12-16T11:24:34+00:00",
       "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil"
-    },
-    {
-      "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-      "link": "https://therecord.media/nemesiis-autohunt",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-16T11:02:00+00:00",
-      "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday."
     },
     {
       "title": "Introducing AI @ Work",
@@ -307,30 +331,6 @@
       "category": "research",
       "published": "2026-12-16T05:00:00+00:00",
       "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does n"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33630",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-16T04:25:11+00:00",
-      "summary": ""
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Krebs on Security",
-      "category": "cybersecurity",
-      "published": "2026-12-16T03:00:29+00:00",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn the"
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-16T01:00:00+00:00",
-      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations."
     }
   ]
 }
