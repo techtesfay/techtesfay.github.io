@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:21:51.242922+00:00",
+  "generated_at": "2026-12-19T02:51:55.397113+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-18T21:36:22+00:00",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+    },
     {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
       "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
@@ -141,7 +149,7 @@
       "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip"
     },
     {
-      "title": "Why people aren\u2019t always onboard with longevity research",
+      "title": "Why people aren\u2019t always on board with longevity research",
       "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
       "source": "MIT Technology Review",
       "category": "ai",
@@ -323,14 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-18T03:05:10+00:00",
       "summary": ""
-    },
-    {
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "link": "https://isc.sans.edu/diary/rss/33636",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-18T01:04:20+00:00",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, you"
     }
   ]
 }
