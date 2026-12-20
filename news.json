@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:16:58.048858+00:00",
+  "generated_at": "2026-12-20T16:25:27.660911+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-20T16:22:00+00:00",
+      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn\u2019t taken up by Congress \u2014 and it\u2019s unclear whether she will be before Democrats retake the majority in January."
+    },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -147,14 +155,6 @@
       "category": "ai",
       "published": "2026-12-18T11:30:00+00:00",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "title": "More than 20 brands hit in 10 days as Britain\u2019s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-18T11:26:00+00:00",
-      "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches "
     },
     {
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
