@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:25:27.660911+00:00",
+  "generated_at": "2026-12-20T20:50:13.620938+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-20T16:43:00+00:00",
+      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month."
+    },
     {
       "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
       "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
@@ -51,6 +59,14 @@
       "category": "cybersecurity",
       "published": "2026-12-18T21:36:22+00:00",
       "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+    },
+    {
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-18T20:11:56+00:00",
+      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
     },
     {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -107,14 +123,6 @@
       "category": "cybersecurity",
       "published": "2026-12-18T15:00:00+00:00",
       "summary": "If your team can't report time to ownership, you need to build that metric."
-    },
-    {
-      "title": "FBI warns of fake \u2018CITA Lab\u2019 company operating as North Korean front for blockchain attacks",
-      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-18T14:20:00+00:00",
-      "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to \u201clure targets into fraudulent employment interviews and \u2018code review tests\u2019 that surreptitiously insta"
     },
     {
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
@@ -315,14 +323,6 @@
       "category": "ai",
       "published": "2026-12-17T09:40:09+00:00",
       "summary": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti"
-    },
-    {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-17T06:00:00+00:00",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
     },
     {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
