@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:40:23.509447+00:00",
+  "generated_at": "2026-12-21T23:52:13.536478+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,126 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "published": "2026-12-21T23:05:56+00:00",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-21T21:48:37+00:00",
+      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
+    },
+    {
+      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+      "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-21T21:20:00+00:00",
+      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum."
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-21T19:31:58+00:00",
+      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims."
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-21T19:26:41+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hy"
+    },
+    {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-21T18:53:31+00:00",
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials "
+    },
+    {
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-21T18:33:29+00:00",
+      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named "
+    },
+    {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-21T18:09:44+00:00",
+      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. "
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-21T17:56:57+00:00",
+      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian securit"
+    },
+    {
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "link": "https://therecord.media/quest-cyberattack-data-sec",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-21T16:15:00+00:00",
+      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission."
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-21T15:27:39+00:00",
+      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits."
+    },
+    {
+      "title": "\u26a1 Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-21T15:10:41+00:00",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu"
+    },
+    {
+      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services."
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-21T14:00:24+00:00",
+      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk."
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
     {
       "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
       "link": "https://therecord.media/eurostar-cyberattack-europe-trains",
@@ -69,14 +189,6 @@
       "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr"
     },
     {
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-21T11:30:00+00:00",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published"
-    },
-    {
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
       "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
       "source": "Dark Reading",
@@ -98,15 +210,23 @@
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-21T10:00:00+00:00",
-      "summary": "Hello, and welcome to MIT Technologies Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the "
+      "summary": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the st"
     },
     {
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-21T07:27:23+00:00",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo"
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
       "title": "SNARKUNSAT: Verifiable UNSAT at Scale",
@@ -211,126 +331,6 @@
       "category": "research",
       "published": "2026-12-21T05:00:00+00:00",
       "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing G"
-    },
-    {
-      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "link": "https://arxiv.org/abs/2612.29697",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pr"
-    },
-    {
-      "title": "Encoding Move Recommendations using Hanabi Hints",
-      "link": "https://arxiv.org/abs/2612.29698",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strat"
-    },
-    {
-      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-      "link": "https://arxiv.org/abs/2612.29743",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions an"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "link": "https://isc.sans.edu/diary/rss/33642",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-21T02:05:17+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Senate approves FISA renewal, sending it to Trump",
-      "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-20T16:43:00+00:00",
-      "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month."
-    },
-    {
-      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-      "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-20T16:22:00+00:00",
-      "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn\u2019t taken up by Congress \u2014 and it\u2019s unclear whether she will be before Democrats retake the majority in January."
-    },
-    {
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-19T07:23:54+00:00",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is "
-    },
-    {
-      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-19T06:57:04+00:00",
-      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona"
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-19T06:49:06+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex"
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-18T21:36:22+00:00",
-      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
-    },
-    {
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-18T20:11:56+00:00",
-      "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-18T18:38:26+00:00",
-      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-      "link": "https://therecord.media/italy-social-media-ban-children",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-18T18:32:00+00:00",
-      "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban."
-    },
-    {
-      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-18T15:22:00+00:00",
-      "summary": "The Information Commission, Britain\u2019s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 \u2014 an \u201ceasily exploitable\u201d vulnerability in Oracle\u2019s WebLogic server first disclosed in 2"
-    },
-    {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-18T15:00:00+00:00",
-      "summary": "If your team can't report time to ownership, you need to build that metric."
     }
   ]
 }
