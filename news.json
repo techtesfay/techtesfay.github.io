@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:03:50.189229+00:00",
+  "generated_at": "2026-12-22T22:34:05.215131+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,12 +13,92 @@
   ],
   "items": [
     {
-      "title": "AI agents used in hacking campaign targeting US, European defense industries",
-      "link": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-22T19:22:06+00:00",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+    },
+    {
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
       "source": "The Record",
       "category": "cybersecurity",
-      "published": "2026-12-22T12:19:00+00:00",
-      "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of"
+      "published": "2026-12-22T18:51:00+00:00",
+      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, a"
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-22T18:14:00+00:00",
+      "summary": "At the heart of the complaint are the chat features central to Roblox\u2019s gameplay, which allow users to interact with other players."
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-22T17:42:41+00:00",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass"
+    },
+    {
+      "title": "UK Labour Party confirms member data \u2018accessed\u2019 in cyber incident",
+      "link": "https://therecord.media/uk-labor-party-data-breach",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-22T17:39:00+00:00",
+      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised."
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-22T17:31:20+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au"
+    },
+    {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-22T16:20:00+00:00",
+      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI."
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-22T15:30:00+00:00",
+      "summary": "After discovering the hackers in USPS systems, they \u201ctook appropriate steps to investigate, contain, and remediate the activity.\u201d"
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-22T14:53:38+00:00",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa"
+    },
+    {
+      "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-22T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of t"
     },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -35,6 +115,14 @@
       "category": "cybersecurity",
       "published": "2026-12-22T12:00:00+00:00",
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its M"
+    },
+    {
+      "title": "An update on OpenAI\u2019s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
     },
     {
       "title": "AI in science: 5 existential questions, answered",
@@ -213,22 +301,6 @@
       "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts "
     },
     {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T02:28:11+00:00",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T02:26:28+00:00",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou"
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
       "link": "https://isc.sans.edu/diary/rss/33646",
       "source": "SANS Internet Storm Center",
@@ -237,12 +309,20 @@
       "summary": ""
     },
     {
-      "title": "British tax agency rejects hack \u2018cover-up\u2019 claims after 8.5 million people\u2019s data stolen",
-      "link": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "source": "The Record",
-      "category": "cybersecurity",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "category": "ai",
       "published": "2026-12-22T00:00:00+00:00",
-      "summary": "British lawmakers from three parties are criticizing the country\u2019s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people\u2019s data and the agency\u2019s subsequent decision not to tell them about the"
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+    },
+    {
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-21T23:18:38+00:00",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace."
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -251,86 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-21T23:05:56+00:00",
       "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o"
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-21T21:48:37+00:00",
-      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
-    },
-    {
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-21T21:20:00+00:00",
-      "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum."
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-21T19:31:58+00:00",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims."
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-21T19:26:41+00:00",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hy"
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-21T18:53:31+00:00",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials "
-    },
-    {
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "link": "https://therecord.media/quest-cyberattack-data-sec",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-21T16:15:00+00:00",
-      "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission."
-    },
-    {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-21T15:27:39+00:00",
-      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits."
-    },
-    {
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "link": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-21T15:00:00+00:00",
-      "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services."
-    },
-    {
-      "title": "America's Cybersecurity Wake-Up Call",
-      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-21T14:00:24+00:00",
-      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk."
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-21T14:00:00+00:00",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     }
   ]
 }
