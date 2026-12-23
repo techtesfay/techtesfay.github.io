@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:49:00.241075+00:00",
+  "generated_at": "2026-12-23T12:47:06.512669+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,190 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T11:43:04+00:00",
+      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they"
+    },
+    {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T11:41:17+00:00",
+      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes["
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T10:00:46+00:00",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d"
+    },
+    {
+      "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
+      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-23T10:00:00+00:00",
+      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI "
+    },
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "link": "https://isc.sans.edu/diary/rss/33650",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-23T08:24:03+00:00",
+      "summary": "Wireshark has a new feature: process metadata capture."
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T08:21:46+00:00",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T08:06:55+00:00",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T"
+    },
+    {
+      "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+      "link": "https://arxiv.org/abs/2612.35590",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35590v1 Announce Type: new Abstract: In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims "
+    },
+    {
+      "title": "CATA-KEY: Compromise-Aware Trust-Adaptive Authenticated Key Establishment Framework for Smart Grids",
+      "link": "https://arxiv.org/abs/2612.35711",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35711v1 Announce Type: new Abstract: Smart grid deployments require authenticated key establishment for millions of field devices with varying computational capabilities and risks of compromise. Existing schem"
+    },
+    {
+      "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+      "link": "https://arxiv.org/abs/2612.35739",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35739v1 Announce Type: new Abstract: The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on "
+    },
+    {
+      "title": "Where AI Assurance Ends: Designing Forensic Readiness into AI Systems",
+      "link": "https://arxiv.org/abs/2612.35813",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35813v1 Announce Type: new Abstract: Artificial intelligence (AI) systems are now evaluated before deployment, monitored while they run and constrained by runtime policy. These assurance practices answer a que"
+    },
+    {
+      "title": "A Semi-Free-Start Collision for 42-Round SHA-256",
+      "link": "https://arxiv.org/abs/2612.35824",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35824v1 Announce Type: new Abstract: Prior semi-free-start (SFS) collisions for round-reduced SHA-256 reached 38 steps (Mendel, Nad, and Schlaffer, EUROCRYPT 2013), 39 steps (Li, Liu, and Wang, EUROCRYPT 2024)"
+    },
+    {
+      "title": "DID for Secure AIS Messages and Data Delivery for Maritime Vessels",
+      "link": "https://arxiv.org/abs/2612.35866",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35866v1 Announce Type: new Abstract: GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, "
+    },
+    {
+      "title": "A Privacy Washing Evaluation Framework",
+      "link": "https://arxiv.org/abs/2612.35929",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35929v1 Announce Type: new Abstract: Privacy washing happens when an organization claims to implement measures to protect privacy while omitting potential harms that remain in spite of the measures, or are int"
+    },
+    {
+      "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
+      "link": "https://arxiv.org/abs/2612.35946",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35946v1 Announce Type: new Abstract: Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Er"
+    },
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "link": "https://arxiv.org/abs/2612.35591",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "link": "https://arxiv.org/abs/2612.35695",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and s"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "link": "https://arxiv.org/abs/2612.35709",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At t"
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "link": "https://arxiv.org/abs/2612.35713",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, acce"
+    },
+    {
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.35728",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this di"
+    },
+    {
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "link": "https://arxiv.org/abs/2612.35735",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35735v1 Announce Type: new Abstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-dete"
+    },
+    {
+      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "link": "https://arxiv.org/abs/2612.35740",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35740v1 Announce Type: new Abstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim o"
+    },
+    {
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "link": "https://arxiv.org/abs/2612.35756",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offlo"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "link": "https://isc.sans.edu/diary/rss/33652",
@@ -106,7 +290,7 @@
       "source": "The Hacker News",
       "category": "cybersecurity",
       "published": "2026-12-22T14:53:38+00:00",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa"
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX"
     },
     {
       "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
@@ -115,22 +299,6 @@
       "category": "ai",
       "published": "2026-12-22T13:10:00+00:00",
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of t"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T12:01:04+00:00",
-      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview\u2014a domain-specific large language model developed by its M"
     },
     {
       "title": "An update on OpenAI\u2019s approach to safety cases",
@@ -157,180 +325,12 @@
       "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati"
     },
     {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T08:51:20+00:00",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T07:33:08+00:00",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202"
-    },
-    {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
       "link": "https://isc.sans.edu/diary/rss/33648",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-22T06:48:16+00:00",
       "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid ans"
-    },
-    {
-      "title": "Foundations of Quantum Card-Based Protocols",
-      "link": "https://arxiv.org/abs/2612.31377",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31377v1 Announce Type: new Abstract: In card-based cryptography, parties jointly compute a function using physical cards while keeping their inputs secret. We construct card-based protocols for a class of sing"
-    },
-    {
-      "title": "Smooth Indistinguishable Distributions for Differentially Private Mechanisms",
-      "link": "https://arxiv.org/abs/2612.31386",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31386v1 Announce Type: new Abstract: With the increasing volume of information in modern society, the importance of research on privacy protection is often highlighted. In particular, the concept of differenti"
-    },
-    {
-      "title": "LibSeeker: Compilation Unit-Aware Library Identification for Statically Linked Binaries",
-      "link": "https://arxiv.org/abs/2612.31442",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31442v1 Announce Type: new Abstract: Identifying third-party libraries in statically linked binaries is crucial for reverse engineering, vulnerability detection, and software supply chain security. Existing ap"
-    },
-    {
-      "title": "Large Language Model Companion for Real-Time Transmission System Security Management",
-      "link": "https://arxiv.org/abs/2612.31447",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31447v1 Announce Type: new Abstract: Transmission system operators receive a continuous flow of information about the system and must ensure its secure operation. In practice, they have access to many computat"
-    },
-    {
-      "title": "When Secrets Reveal Themselves: Vulnerabilities of Covariant Transformations in Private LLM Inference and a Low-rank Remedy",
-      "link": "https://arxiv.org/abs/2612.31451",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31451v1 Announce Type: new Abstract: Covariant transformations provide an efficient approach to privacy-preserving large language model (LLM) inference by applying secret transformations to private inputs and "
-    },
-    {
-      "title": "Holding the Ground: Context-Grounded, Closed-Loop LLM Orchestration of Endpoint Security Through AI-Free Agents",
-      "link": "https://arxiv.org/abs/2612.31458",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31458v1 Announce Type: new Abstract: Attackers now use large language models (LLMs) to plan intrusions and to generate commands at run time; one model provider reported a campaign in which, by its estimate, th"
-    },
-    {
-      "title": "From Prompts to Payloads: The Evolution of LLM-Powered Offensive Cyber Operations",
-      "link": "https://arxiv.org/abs/2612.31460",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31460v1 Announce Type: new Abstract: Large Language Models (LLMs) are increasingly being integrated into offensive cyber operations, shifting from offline productivity assistants to autonomous agents. While in"
-    },
-    {
-      "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
-      "link": "https://arxiv.org/abs/2612.31553",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31553v1 Announce Type: new Abstract: Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into"
-    },
-    {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "link": "https://arxiv.org/abs/2612.31364",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sc"
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "link": "https://arxiv.org/abs/2612.31382",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisio"
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "link": "https://arxiv.org/abs/2612.31455",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifie"
-    },
-    {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "link": "https://arxiv.org/abs/2612.31466",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curati"
-    },
-    {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "link": "https://arxiv.org/abs/2612.31511",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contrac"
-    },
-    {
-      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
-      "link": "https://arxiv.org/abs/2612.31537",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is imped"
-    },
-    {
-      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
-      "link": "https://arxiv.org/abs/2612.31555",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31555v1 Announce Type: new Abstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pip"
-    },
-    {
-      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
-      "link": "https://arxiv.org/abs/2612.31562",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-22T05:00:00+00:00",
-      "summary": "arXiv:2612.31562v1 Announce Type: new Abstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress t"
-    },
-    {
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T02:39:40+00:00",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts "
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33646",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-22T02:00:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T00:00:00+00:00",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     }
   ]
 }
