@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:47:06.512669+00:00",
+  "generated_at": "2026-12-23T22:21:07.105956+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,28 +13,156 @@
   ],
   "items": [
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "source": "The Hacker News",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "source": "The Record",
       "category": "cybersecurity",
-      "published": "2026-12-23T11:43:04+00:00",
-      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they"
+      "published": "2026-12-23T21:25:00+00:00",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
     },
     {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "source": "The Hacker News",
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source": "Dark Reading",
       "category": "cybersecurity",
-      "published": "2026-12-23T11:41:17+00:00",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes["
+      "published": "2026-12-23T20:00:16+00:00",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
     },
     {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-23T20:00:00+00:00",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city\u2019s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "source": "The Hacker News",
       "category": "cybersecurity",
-      "published": "2026-12-23T10:00:46+00:00",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d"
+      "published": "2026-12-23T19:36:16+00:00",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-23T17:05:31+00:00",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
+    },
+    {
+      "title": "The problem with crop-based jet fuel",
+      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes? That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made fro"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-23T17:00:00+00:00",
+      "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had "
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T16:50:51+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent"
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-23T16:30:00+00:00",
+      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T16:09:00+00:00",
+      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the "
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T15:43:25+00:00",
+      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an "
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T15:29:06+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we"
+    },
+    {
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-23T15:20:00+00:00",
+      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
+    },
+    {
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-23T14:33:00+00:00",
+      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was \u201cinvestigating a security problem\" affecting two of its services."
+    },
+    {
+      "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-23T13:10:00+00:00",
+      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
+    },
+    {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T12:56:04+00:00",
+      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed "
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T12:16:48+00:00",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t"
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-23T12:09:21+00:00",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the "
     },
     {
       "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
@@ -51,22 +179,6 @@
       "category": "cybersecurity",
       "published": "2026-12-23T08:24:03+00:00",
       "summary": "Wireshark has a new feature: process metadata capture."
-    },
-    {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T08:21:46+00:00",
-      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T08:06:55+00:00",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T"
     },
     {
       "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
@@ -205,132 +317,20 @@
       "summary": ""
     },
     {
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-22T22:27:55+00:00",
       "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-22T19:22:06+00:00",
-      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-22T18:51:00+00:00",
-      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, a"
-    },
-    {
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-22T18:14:00+00:00",
-      "summary": "At the heart of the complaint are the chat features central to Roblox\u2019s gameplay, which allow users to interact with other players."
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T17:42:41+00:00",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass"
-    },
-    {
-      "title": "UK Labour Party confirms member data \u2018accessed\u2019 in cyber incident",
-      "link": "https://therecord.media/uk-labor-party-data-breach",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-22T17:39:00+00:00",
-      "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised."
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T17:31:20+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au"
-    },
-    {
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-22T16:20:00+00:00",
-      "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI."
-    },
-    {
-      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-22T15:30:00+00:00",
-      "summary": "After discovering the hackers in USPS systems, they \u201ctook appropriate steps to investigate, contain, and remediate the activity.\u201d"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-22T14:53:38+00:00",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX"
-    },
-    {
-      "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-22T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of t"
-    },
-    {
-      "title": "An update on OpenAI\u2019s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-22T10:00:00+00:00",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba"
-    },
-    {
-      "title": "MIT Technology Review\u2019s most popular stories of 2026",
-      "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-22T10:00:00+00:00",
-      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversati"
-    },
-    {
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33648",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-22T06:48:16+00:00",
-      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid ans"
     }
   ]
 }
