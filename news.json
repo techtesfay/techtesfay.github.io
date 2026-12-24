@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:53:04.231182+00:00",
+  "generated_at": "2026-12-24T22:16:10.878159+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,12 +13,68 @@
   ],
   "items": [
     {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T16:02:30+00:00",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A"
+    },
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-24T15:00:00+00:00",
+      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-24T14:30:00+00:00",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T14:09:37+00:00",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T14:06:20+00:00",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-24T14:00:33+00:00",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
+    },
+    {
       "title": "AI is giving people an extreme case of future shock",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-24T10:00:00+00:00",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Clau"
+    },
+    {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-24T09:30:00+00:00",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w"
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -181,12 +237,12 @@
       "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is "
     },
     {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "The Record",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "source": "Dark Reading",
       "category": "cybersecurity",
-      "published": "2026-12-24T00:00:00+00:00",
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w"
+      "published": "2026-12-23T22:51:14+00:00",
+      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
     },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -221,6 +277,14 @@
       "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026"
     },
     {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-23T18:49:38+00:00",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations."
+    },
+    {
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
       "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
       "source": "Dark Reading",
@@ -253,14 +317,6 @@
       "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had "
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T16:50:51+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent"
-    },
-    {
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "source": "The Record",
@@ -269,68 +325,12 @@
       "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
     },
     {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T16:09:00+00:00",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the "
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T15:43:25+00:00",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an "
-    },
-    {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T15:20:00+00:00",
-      "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
-    },
-    {
       "title": "The Download: Science\u2019s existential AI crisis and the right to know",
       "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-23T13:10:00+00:00",
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
-    },
-    {
-      "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
-      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI "
-    },
-    {
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33650",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-23T08:24:03+00:00",
-      "summary": "Wireshark has a new feature: process metadata capture."
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33652",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-23T02:00:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     }
   ]
 }
