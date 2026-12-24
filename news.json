@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:52:35.230926+00:00",
+  "generated_at": "2026-12-24T12:53:04.231182+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,182 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Clau"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T09:24:19+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, "
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T09:24:16+00:00",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T06:32:03+00:00",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-24T05:48:28+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit"
+    },
+    {
+      "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+      "link": "https://arxiv.org/abs/2612.37756",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37756v1 Announce Type: new Abstract: Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the veh"
+    },
+    {
+      "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+      "link": "https://arxiv.org/abs/2612.37759",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37759v1 Announce Type: new Abstract: KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key"
+    },
+    {
+      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
+      "link": "https://arxiv.org/abs/2612.37918",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37918v1 Announce Type: new Abstract: Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversa"
+    },
+    {
+      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+      "link": "https://arxiv.org/abs/2612.37946",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37946v1 Announce Type: new Abstract: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages."
+    },
+    {
+      "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
+      "link": "https://arxiv.org/abs/2612.38018",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38018v1 Announce Type: new Abstract: We study reusable simultaneous-message and succinct secure computation (reusable SMS) in the multiparty setting, where one server holds a long input and each of $n$ clients"
+    },
+    {
+      "title": "Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions",
+      "link": "https://arxiv.org/abs/2612.38046",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38046v1 Announce Type: new Abstract: In their seminal work in Eurocrypt 2015, Leurent and Wang showed that XORing two Merkle-Damg{\\aa}rd (MD) hash functions weakens their preimage resistance. They showed an at"
+    },
+    {
+      "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
+      "link": "https://arxiv.org/abs/2612.38059",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38059v1 Announce Type: new Abstract: Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its en"
+    },
+    {
+      "title": "Public-Key Cryptography in $\\mathsf{AC}^0$ against $\\mathsf{AC}^0$ from Circuit Lower Bounds",
+      "link": "https://arxiv.org/abs/2612.38071",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.38071v1 Announce Type: new Abstract: Can public-key encryption be computed by constant-depth circuits, the class AC0, and still be secure against every constant-depth adversary, with no computational assumptio"
+    },
+    {
+      "title": "(Why) Are AI Models Dishonest?",
+      "link": "https://arxiv.org/abs/2612.37768",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training tha"
+    },
+    {
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "link": "https://arxiv.org/abs/2612.37838",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving "
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "link": "https://arxiv.org/abs/2612.37840",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to"
+    },
+    {
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "link": "https://arxiv.org/abs/2612.37875",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question man"
+    },
+    {
+      "title": "Rethinking Abstraction in AI",
+      "link": "https://arxiv.org/abs/2612.37879",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's stat"
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "link": "https://arxiv.org/abs/2612.37882",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their abi"
+    },
+    {
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "link": "https://arxiv.org/abs/2612.37899",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of "
+    },
+    {
+      "title": "Reveal Policies in Diffusion Language Models",
+      "link": "https://arxiv.org/abs/2612.37904",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is "
+    },
+    {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-24T00:00:00+00:00",
+      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w"
+    },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
       "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
@@ -109,14 +285,6 @@
       "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an "
     },
     {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T15:29:06+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we"
-    },
-    {
       "title": "Suspected scam compound boss extradited to US from Japan",
       "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
       "source": "The Record",
@@ -125,44 +293,12 @@
       "summary": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday \u2014 the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
     },
     {
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T14:33:00+00:00",
-      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was \u201cinvestigating a security problem\" affecting two of its services."
-    },
-    {
       "title": "The Download: Science\u2019s existential AI crisis and the right to know",
       "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-23T13:10:00+00:00",
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T12:56:04+00:00",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed "
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T12:16:48+00:00",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T12:09:21+00:00",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the "
     },
     {
       "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
@@ -181,134 +317,6 @@
       "summary": "Wireshark has a new feature: process metadata capture."
     },
     {
-      "title": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
-      "link": "https://arxiv.org/abs/2612.35590",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35590v1 Announce Type: new Abstract: In recent years, organizations have widely used assessment tools and cryptographic inventories to track their migration to post-quantum cryptography (PQC). This study aims "
-    },
-    {
-      "title": "CATA-KEY: Compromise-Aware Trust-Adaptive Authenticated Key Establishment Framework for Smart Grids",
-      "link": "https://arxiv.org/abs/2612.35711",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35711v1 Announce Type: new Abstract: Smart grid deployments require authenticated key establishment for millions of field devices with varying computational capabilities and risks of compromise. Existing schem"
-    },
-    {
-      "title": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
-      "link": "https://arxiv.org/abs/2612.35739",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35739v1 Announce Type: new Abstract: The protected KVM (pKVM) hypervisor in the Android Linux kernel protects security-critical workloads from a compromised host. Its guarantees rest on a lowvisor deployed on "
-    },
-    {
-      "title": "Where AI Assurance Ends: Designing Forensic Readiness into AI Systems",
-      "link": "https://arxiv.org/abs/2612.35813",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35813v1 Announce Type: new Abstract: Artificial intelligence (AI) systems are now evaluated before deployment, monitored while they run and constrained by runtime policy. These assurance practices answer a que"
-    },
-    {
-      "title": "A Semi-Free-Start Collision for 42-Round SHA-256",
-      "link": "https://arxiv.org/abs/2612.35824",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35824v1 Announce Type: new Abstract: Prior semi-free-start (SFS) collisions for round-reduced SHA-256 reached 38 steps (Mendel, Nad, and Schlaffer, EUROCRYPT 2013), 39 steps (Li, Liu, and Wang, EUROCRYPT 2024)"
-    },
-    {
-      "title": "DID for Secure AIS Messages and Data Delivery for Maritime Vessels",
-      "link": "https://arxiv.org/abs/2612.35866",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35866v1 Announce Type: new Abstract: GNSS and AIS messages are prone to spoofing, man-in-the-middle, or replay attacks. Protection against rogue vessels flooding AIS messages remains a challenge. Furthermore, "
-    },
-    {
-      "title": "A Privacy Washing Evaluation Framework",
-      "link": "https://arxiv.org/abs/2612.35929",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35929v1 Announce Type: new Abstract: Privacy washing happens when an organization claims to implement measures to protect privacy while omitting potential harms that remain in spite of the measures, or are int"
-    },
-    {
-      "title": "When Delsarte meets Regev: a quantum algorithm for sampling dual points from Homogeneous spaces",
-      "link": "https://arxiv.org/abs/2612.35946",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35946v1 Announce Type: new Abstract: Regev's quantum reduction has proved to be a fundamental quantum algorithm in cryptography, but also in quantum computing. This reduction demonstrated that Learning With Er"
-    },
-    {
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-      "link": "https://arxiv.org/abs/2612.35591",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this"
-    },
-    {
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "link": "https://arxiv.org/abs/2612.35695",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and s"
-    },
-    {
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-      "link": "https://arxiv.org/abs/2612.35709",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At t"
-    },
-    {
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-      "link": "https://arxiv.org/abs/2612.35713",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, acce"
-    },
-    {
-      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-      "link": "https://arxiv.org/abs/2612.35728",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this di"
-    },
-    {
-      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
-      "link": "https://arxiv.org/abs/2612.35735",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35735v1 Announce Type: new Abstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-dete"
-    },
-    {
-      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
-      "link": "https://arxiv.org/abs/2612.35740",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35740v1 Announce Type: new Abstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim o"
-    },
-    {
-      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
-      "link": "https://arxiv.org/abs/2612.35756",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-23T05:00:00+00:00",
-      "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offlo"
-    },
-    {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "link": "https://isc.sans.edu/diary/rss/33652",
       "source": "SANS Internet Storm Center",
@@ -323,14 +331,6 @@
       "category": "ai",
       "published": "2026-12-23T00:00:00+00:00",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
