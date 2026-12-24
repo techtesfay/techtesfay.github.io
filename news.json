@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:21:07.105956+00:00",
+  "generated_at": "2026-12-24T03:52:35.230926+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -325,12 +325,12 @@
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
     },
     {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-22T22:27:55+00:00",
-      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "category": "ai",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     }
   ]
 }
