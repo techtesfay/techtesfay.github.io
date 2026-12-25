@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:38:17.168232+00:00",
+  "generated_at": "2026-12-25T12:44:19.665338+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,190 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "link": "https://isc.sans.edu/diary/rss/33654",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-25T10:15:10+00:00",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics."
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T10:01:01+00:00",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-25T10:00:00+00:00",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea"
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T09:15:38+00:00",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week"
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T06:53:34+00:00",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T06:09:38+00:00",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi"
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T05:46:28+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De"
+    },
+    {
+      "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+      "link": "https://arxiv.org/abs/2612.39883",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39883v1 Announce Type: new Abstract: Organizations increasingly let AI agents act for them and negotiate with agents of other organizations, and they guard actions such as refunds with an LLM judge that checks"
+    },
+    {
+      "title": "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication",
+      "link": "https://arxiv.org/abs/2612.39922",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39922v1 Announce Type: new Abstract: Physical layer security (PLS) exploits the characteristics of wireless propagation and antennas to provide security at the waveform level. This work addresses transmitted s"
+    },
+    {
+      "title": "Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification",
+      "link": "https://arxiv.org/abs/2612.39932",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39932v1 Announce Type: new Abstract: Systems-on-chip (SoCs) combine many functions on one chip and offer high performance at low power and area. Design and verification effort is directed mainly at these goals"
+    },
+    {
+      "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+      "link": "https://arxiv.org/abs/2612.39982",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39982v1 Announce Type: new Abstract: Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, wa"
+    },
+    {
+      "title": "Robust Calibration of Interactive Verification Systems for LLM Agents",
+      "link": "https://arxiv.org/abs/2612.40035",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.40035v1 Announce Type: new Abstract: Large language model (LLM) agents often generate their responses based on external content, such as retrieved passages and tool outputs, which an attacker can poison. We st"
+    },
+    {
+      "title": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
+      "link": "https://arxiv.org/abs/2612.40065",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.40065v1 Announce Type: new Abstract: The OpenID Foundation (OIDF) and its Connect Working Group began active work on post-quantum (PQ) migration in 2026, following the publication of ML-DSA for JOSE (RFC 9964)"
+    },
+    {
+      "title": "Operationalising Cyber Threat Intelligence in Organisations: A Stakeholder-Activity Process Model",
+      "link": "https://arxiv.org/abs/2612.40085",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.40085v1 Announce Type: new Abstract: Organisations have invested heavily in cyber threat intelligence, yet the field describes what the practice comprises far more completely than it explains how those element"
+    },
+    {
+      "title": "LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection",
+      "link": "https://arxiv.org/abs/2612.40143",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.40143v1 Announce Type: new Abstract: IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Onli"
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "link": "https://arxiv.org/abs/2612.39780",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested "
+    },
+    {
+      "title": "Safe Automated Research",
+      "link": "https://arxiv.org/abs/2612.39815",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis re"
+    },
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "link": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answe"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "link": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging reques"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "link": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, "
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "link": "https://arxiv.org/abs/2612.39837",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, l"
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "link": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating est"
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "link": "https://arxiv.org/abs/2612.39857",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation,"
+    },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -77,166 +261,6 @@
       "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w"
     },
     {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-24T09:24:19+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, "
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-24T09:24:16+00:00",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1"
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-24T06:32:03+00:00",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-24T05:48:28+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit"
-    },
-    {
-      "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
-      "link": "https://arxiv.org/abs/2612.37756",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37756v1 Announce Type: new Abstract: Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the veh"
-    },
-    {
-      "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
-      "link": "https://arxiv.org/abs/2612.37759",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37759v1 Announce Type: new Abstract: KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key"
-    },
-    {
-      "title": "Putting Words in the Model's Mouth: Checking LLM Transcripts",
-      "link": "https://arxiv.org/abs/2612.37918",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37918v1 Announce Type: new Abstract: Chat transcripts are used as evidence of what an AI model said, but anyone can edit them. We ask what a verifier can check with the deployed open-weight model, the conversa"
-    },
-    {
-      "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-      "link": "https://arxiv.org/abs/2612.37946",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37946v1 Announce Type: new Abstract: In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages."
-    },
-    {
-      "title": "Reusable-Input Two-Round MPC with Input-Succinct Communication from LWE",
-      "link": "https://arxiv.org/abs/2612.38018",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.38018v1 Announce Type: new Abstract: We study reusable simultaneous-message and succinct secure computation (reusable SMS) in the multiparty setting, where one server holds a long input and each of $n$ clients"
-    },
-    {
-      "title": "Into the Graph-Verse: 2n/3-Bit Preimage Resistance of the XOR Combiner of HAIFA-Like Hash Functions",
-      "link": "https://arxiv.org/abs/2612.38046",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.38046v1 Announce Type: new Abstract: In their seminal work in Eurocrypt 2015, Leurent and Wang showed that XORing two Merkle-Damg{\\aa}rd (MD) hash functions weakens their preimage resistance. They showed an at"
-    },
-    {
-      "title": "AgentBridged Sandbox: Multi-Agent Isolation for Secure AI Workflows",
-      "link": "https://arxiv.org/abs/2612.38059",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.38059v1 Announce Type: new Abstract: Containerization constrains where an AI agent executes but does not, by itself, prevent misuse of files, credentials, or network access legitimately available within its en"
-    },
-    {
-      "title": "Public-Key Cryptography in $\\mathsf{AC}^0$ against $\\mathsf{AC}^0$ from Circuit Lower Bounds",
-      "link": "https://arxiv.org/abs/2612.38071",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.38071v1 Announce Type: new Abstract: Can public-key encryption be computed by constant-depth circuits, the class AC0, and still be secure against every constant-depth adversary, with no computational assumptio"
-    },
-    {
-      "title": "(Why) Are AI Models Dishonest?",
-      "link": "https://arxiv.org/abs/2612.37768",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training tha"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "link": "https://arxiv.org/abs/2612.37838",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving "
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "link": "https://arxiv.org/abs/2612.37840",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to"
-    },
-    {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "link": "https://arxiv.org/abs/2612.37875",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question man"
-    },
-    {
-      "title": "Rethinking Abstraction in AI",
-      "link": "https://arxiv.org/abs/2612.37879",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's stat"
-    },
-    {
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "link": "https://arxiv.org/abs/2612.37882",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their abi"
-    },
-    {
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "link": "https://arxiv.org/abs/2612.37899",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of "
-    },
-    {
-      "title": "Reveal Policies in Diffusion Language Models",
-      "link": "https://arxiv.org/abs/2612.37904",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is "
-    },
-    {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "source": "Dark Reading",
@@ -267,14 +291,6 @@
       "category": "cybersecurity",
       "published": "2026-12-23T20:00:00+00:00",
       "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city\u2019s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-23T19:36:16+00:00",
-      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026"
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -315,22 +331,6 @@
       "category": "ai",
       "published": "2026-12-23T17:00:00+00:00",
       "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had "
-    },
-    {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T16:30:00+00:00",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
-    },
-    {
-      "title": "The Download: Science\u2019s existential AI crisis and the right to know",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
     }
   ]
 }
