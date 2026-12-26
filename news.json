@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:14:37.005450+00:00",
+  "generated_at": "2026-12-26T03:35:23.136233+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-25T22:10:54+00:00",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e"
+    },
     {
       "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -83,14 +91,6 @@
       "category": "cybersecurity",
       "published": "2026-12-25T06:09:38+00:00",
       "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T05:46:28+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De"
     },
     {
       "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
