@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:37:50.347481+00:00",
+  "generated_at": "2026-12-28T03:38:09.865703+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T03:04:29+00:00",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model"
+    },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "link": "https://isc.sans.edu/diary/rss/33656",
@@ -91,14 +99,6 @@
       "category": "ai",
       "published": "2026-12-25T10:00:00+00:00",
       "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T09:15:38+00:00",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week"
     },
     {
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
