@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T03:38:09.865703+00:00",
+  "generated_at": "2026-12-28T14:57:18.650757+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,70 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "French law firm whose clients include Telegram\u2019s Durov confirms cyberattack",
+      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T14:45:00+00:00",
+      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claime"
+    },
+    {
+      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T13:00:00+00:00",
+      "summary": "A cyberattack on city hall in Krakow, Poland\u2019s second-largest city, has disrupted most of the municipal administration\u2019s electronic services, leaving residents struggling to obtain official documents, make payments and a"
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-28T10:00:00+00:00",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o"
+    },
+    {
+      "title": "What\u2019s next in space for 2027",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-28T10:00:00+00:00",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T05:46:55+00:00",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first "
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T04:34:56+00:00",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its "
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T04:16:20+00:00",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T03:49:24+00:00",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan"
+    },
     {
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
       "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -53,44 +117,12 @@
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e"
     },
     {
-      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T18:28:52+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T17:19:21+00:00",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T15:53:47+00:00",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co"
-    },
-    {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
       "link": "https://isc.sans.edu/diary/rss/33654",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-25T10:15:10+00:00",
       "summary": "Wireshark has a new, nifty feature: distribution statistics."
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T10:01:01+00:00",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -165,14 +197,6 @@
       "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
     },
     {
-      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T20:00:00+00:00",
-      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city\u2019s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
-    },
-    {
       "title": "Healthcare Gets New AI-Focused Playbooks",
       "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "source": "Dark Reading",
@@ -213,28 +237,12 @@
       "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had "
     },
     {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T16:30:00+00:00",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
-    },
-    {
       "title": "The Download: Science\u2019s existential AI crisis and the right to know",
       "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "source": "MIT Technology Review",
       "category": "ai",
       "published": "2026-12-23T13:10:00+00:00",
       "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
-    },
-    {
-      "title": "This astrophysicist\u2019s techniques could reveal the very first stars",
-      "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T10:00:00+00:00",
-      "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. \u201cI "
     },
     {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -283,14 +291,6 @@
       "category": "ai",
       "published": "2026-12-22T19:00:00+00:00",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
-      "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-22T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of t"
     },
     {
       "title": "An update on OpenAI\u2019s approach to safety cases",
