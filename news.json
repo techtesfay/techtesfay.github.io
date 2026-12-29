@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:57:18.650757+00:00",
+  "generated_at": "2026-12-29T01:19:30.655745+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -13,6 +13,78 @@
   ],
   "items": [
     {
+      "title": "University of Arizona delays classes after cyberattack",
+      "link": "https://therecord.media/arizona-cyberattack-university-ai",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T19:15:00+00:00",
+      "summary": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes."
+    },
+    {
+      "title": "Cyberattack disrupts access to hundreds of scientific journals",
+      "link": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T18:59:00+00:00",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world\u2019s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach."
+    },
+    {
+      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T17:15:00+00:00",
+      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees."
+    },
+    {
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T17:00:39+00:00",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c"
+    },
+    {
+      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-28T16:45:00+00:00",
+      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency."
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T16:27:40+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T16:09:24+00:00",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T16:04:50+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-28T15:47:05+00:00",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b"
+    },
+    {
       "title": "French law firm whose clients include Telegram\u2019s Durov confirms cyberattack",
       "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
       "source": "The Record",
@@ -21,12 +93,20 @@
       "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claime"
     },
     {
-      "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
-      "link": "https://therecord.media/krakow-poland-cyberattack-outages",
-      "source": "The Record",
+      "title": "A Tour of Hacktivism in the United States",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "source": "Dark Reading",
       "category": "cybersecurity",
-      "published": "2026-12-28T13:00:00+00:00",
-      "summary": "A cyberattack on city hall in Krakow, Poland\u2019s second-largest city, has disrupted most of the municipal administration\u2019s electronic services, leaving residents struggling to obtain official documents, make payments and a"
+      "published": "2026-12-28T14:30:00+00:00",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it."
+    },
+    {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-28T14:00:00+00:00",
+      "summary": "A year after Dark Reading\u2019s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals."
     },
     {
       "title": "This invisible light could make indoor air safer",
@@ -69,52 +149,12 @@
       "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a"
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T03:49:24+00:00",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T03:04:29+00:00",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model"
-    },
-    {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "link": "https://isc.sans.edu/diary/rss/33656",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-27T09:37:43+00:00",
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-26T08:47:44+00:00",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-26T06:46:11+00:00",
-      "summary": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-25T22:10:54+00:00",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e"
     },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -131,14 +171,6 @@
       "category": "ai",
       "published": "2026-12-25T10:00:00+00:00",
       "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea"
-    },
-    {
-      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
-      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-24T15:00:00+00:00",
-      "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -165,28 +197,12 @@
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Clau"
     },
     {
-      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-24T09:30:00+00:00",
-      "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w"
-    },
-    {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-23T22:51:14+00:00",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
-    },
-    {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-23T21:25:00+00:00",
-      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
     },
     {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -277,14 +293,6 @@
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
     },
     {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-22T22:27:55+00:00",
-      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
-    },
-    {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI News",
@@ -323,14 +331,6 @@
       "category": "ai",
       "published": "2026-12-22T00:00:00+00:00",
       "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "source": "Krebs on Security",
-      "category": "cybersecurity",
-      "published": "2026-12-21T23:05:56+00:00",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o"
     }
   ]
 }
