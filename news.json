@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:19:30.655745+00:00",
+  "generated_at": "2026-12-29T14:05:39.122340+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,254 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-29T14:00:00+00:00",
+      "summary": "Y2K\u2019s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline."
+    },
+    {
+      "title": "Citrix says breach exposed customers\u2019 device management credentials",
+      "link": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-29T13:30:00+00:00",
+      "summary": "Citrix said an attacker broke into one of its cloud services on Christmas Eve and stole customer data, potentially exposing the passwords and keys organizations use to manage their employees\u2019 phones and laptops."
+    },
+    {
+      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "link": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-29T13:27:00+00:00",
+      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system \u2014 and data for about 5.83 million patients \u2014 after a firewall engineer temporarily turned"
+    },
+    {
+      "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "link": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-29T13:00:00+00:00",
+      "summary": "Russia\u2019s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine."
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T12:46:39+00:00",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw,"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T12:31:15+00:00",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identif"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T12:15:11+00:00",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the res"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T12:03:05+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Softwar"
+    },
+    {
+      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33658",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-29T11:22:43+00:00",
+      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
+    },
+    {
+      "title": "How will we know when we\u2019ve found life beyond Earth?",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly "
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-29T10:00:00+00:00",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week "
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T07:50:25+00:00",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 1"
+    },
+    {
+      "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+      "link": "https://arxiv.org/abs/2612.41458",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41458v1 Announce Type: new Abstract: Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI sys"
+    },
+    {
+      "title": "Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses",
+      "link": "https://arxiv.org/abs/2612.41462",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41462v1 Announce Type: new Abstract: Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this atta"
+    },
+    {
+      "title": "Detecting Stealthy Bit-Flip Attacks in Large Language Models with Canary Prompts under Nondeterministic Inference",
+      "link": "https://arxiv.org/abs/2612.41466",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41466v1 Announce Type: new Abstract: Stealthy bit-flip attacks (BFAs) on large language models (LLMs) can alter model outputs while preserving text fluency, limiting text-based anomaly detection. Monitoring co"
+    },
+    {
+      "title": "What Counts as a Match in Vulnerability Detection? A Dataset with Fine-Grained Annotations Linking Root-Cause Lines to Weakness Types",
+      "link": "https://arxiv.org/abs/2612.41467",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41467v1 Announce Type: new Abstract: A large language model (LLM) can correctly flag a vulnerable function while pointing to the wrong lines or attributing the vulnerability to the wrong weakness type. Evaluat"
+    },
+    {
+      "title": "SNUPI: Statistically-Validated, Non-Stationary Updating of Public Intelligence for Evidence-Based Indicator Decay",
+      "link": "https://arxiv.org/abs/2612.41483",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41483v1 Announce Type: new Abstract: Threat intelligence platforms expire indicators of compromise with decay curves whose constants are set by hand or fitted once and never tested on later data. This paper pr"
+    },
+    {
+      "title": "AgentTreadmill: Scalable and Sustained Network Deception Against AI Agents",
+      "link": "https://arxiv.org/abs/2612.41517",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41517v1 Announce Type: new Abstract: Autonomous penetration-testing agents have shifted cyberattacks from human-guided workflows to near machine-speed campaigns. Powered by LLMs and tool-use harnesses, these a"
+    },
+    {
+      "title": "Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU",
+      "link": "https://arxiv.org/abs/2612.41522",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41522v1 Announce Type: new Abstract: Fully homomorphic encryption (FHE) enables an untrusted GPU server to run language models on private prompts without hardware trust assumptions, yet non-interactive encrypt"
+    },
+    {
+      "title": "Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations",
+      "link": "https://arxiv.org/abs/2612.41523",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41523v1 Announce Type: new Abstract: Shadow-model membership inference attacks (MIAs), such as RMIA and the reference attack, are widely used to audit differentially private (DP) training. An audit should meas"
+    },
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "link": "https://arxiv.org/abs/2612.41482",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41482v1 Announce Type: new Abstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readou"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "link": "https://arxiv.org/abs/2612.41516",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41516v1 Announce Type: new Abstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-c"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "link": "https://arxiv.org/abs/2612.41536",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41536v1 Announce Type: new Abstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof us"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "link": "https://arxiv.org/abs/2612.41541",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41541v1 Announce Type: new Abstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice th"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "link": "https://arxiv.org/abs/2612.41563",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across mu"
+    },
+    {
+      "title": "A Tractable Circuit Zoo",
+      "link": "https://arxiv.org/abs/2612.41599",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41599v1 Announce Type: new Abstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in "
+    },
+    {
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "link": "https://arxiv.org/abs/2612.41603",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41603v1 Announce Type: new Abstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GP"
+    },
+    {
+      "title": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "link": "https://arxiv.org/abs/2612.41617",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "arXiv:2612.41617v1 Announce Type: new Abstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-qualit"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T04:18:04+00:00",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerabilit"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T04:07:44+00:00",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that sig"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-29T03:48:40+00:00",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, bu"
+    },
     {
       "title": "University of Arizona delays classes after cyberattack",
       "link": "https://therecord.media/arizona-cyberattack-university-ai",
@@ -27,70 +275,6 @@
       "category": "cybersecurity",
       "published": "2026-12-28T18:59:00+00:00",
       "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world\u2019s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach."
-    },
-    {
-      "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-      "link": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-28T17:15:00+00:00",
-      "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees."
-    },
-    {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T17:00:39+00:00",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c"
-    },
-    {
-      "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-      "link": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-28T16:45:00+00:00",
-      "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency."
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T16:27:40+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T16:09:24+00:00",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T16:04:50+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T15:47:05+00:00",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b"
-    },
-    {
-      "title": "French law firm whose clients include Telegram\u2019s Durov confirms cyberattack",
-      "link": "https://therecord.media/france-cyberattack-ransomware-anubis",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-28T14:45:00+00:00",
-      "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claime"
     },
     {
       "title": "A Tour of Hacktivism in the United States",
@@ -125,30 +309,6 @@
       "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa"
     },
     {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T05:46:55+00:00",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first "
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T04:34:56+00:00",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its "
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-28T04:16:20+00:00",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a"
-    },
-    {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
       "link": "https://isc.sans.edu/diary/rss/33656",
       "source": "SANS Internet Storm Center",
@@ -171,166 +331,6 @@
       "category": "ai",
       "published": "2026-12-25T10:00:00+00:00",
       "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea"
-    },
-    {
-      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-24T14:30:00+00:00",
-      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
-    },
-    {
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-24T14:00:33+00:00",
-      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-24T10:00:00+00:00",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Clau"
-    },
-    {
-      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-23T22:51:14+00:00",
-      "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
-    },
-    {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-23T20:00:16+00:00",
-      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
-    },
-    {
-      "title": "Healthcare Gets New AI-Focused Playbooks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-23T18:49:38+00:00",
-      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations."
-    },
-    {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-23T17:05:31+00:00",
-      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn\u2019t it be great if we could just \u2026 grow more fuel to power our planes? That\u2019s the promise of some sustainable aviation fuels, or SAFs, which can be made fro"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "Our investigation into why people are dying where some of the country\u2019s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy. Ram\u00edrez knew his son Edson had "
-    },
-    {
-      "title": "The Download: Science\u2019s existential AI crisis and the right to know",
-      "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-23T13:10:00+00:00",
-      "summary": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, l"
-    },
-    {
-      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33650",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-23T08:24:03+00:00",
-      "summary": "Wireshark has a new feature: process metadata capture."
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
-      "link": "https://isc.sans.edu/diary/rss/33652",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-23T02:00:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T19:00:00+00:00",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-    },
-    {
-      "title": "An update on OpenAI\u2019s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T12:00:00+00:00",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-    },
-    {
-      "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33648",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-22T06:48:16+00:00",
-      "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid ans"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-      "link": "https://isc.sans.edu/diary/rss/33646",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-22T02:00:02+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News",
-      "category": "ai",
-      "published": "2026-12-22T00:00:00+00:00",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
     }
   ]
 }
