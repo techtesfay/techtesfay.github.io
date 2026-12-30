@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:16:46.520770+00:00",
+  "generated_at": "2026-12-30T23:00:57.306743+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,78 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-30T22:00:00+00:00",
+      "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption."
+    },
+    {
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-30T20:52:00+00:00",
+      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors."
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-30T19:55:00+00:00",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court\u2019s Chief Justice to issue an executive order suspending court dates until January 6."
+    },
+    {
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-30T18:30:00+00:00",
+      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting t"
+    },
+    {
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "link": "https://isc.sans.edu/diary/rss/33662",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-30T15:45:03+00:00",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-30T15:18:58+00:00",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb"
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-30T15:07:26+00:00",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve"
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-30T14:00:00+00:00",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week."
+    },
+    {
+      "title": "Slovakia confirms cyberattack on government systems",
+      "link": "https://therecord.media/slovakia-cyberattack-government-office",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-30T13:15:00+00:00",
+      "summary": "Slovakia\u2019s Government Office \u2014 a body supporting the prime minister and cabinet \u2014 has taken some services offline as a precaution following a cyberattack."
+    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -205,44 +277,12 @@
       "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
     },
     {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-30T00:00:00+00:00",
-      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan\u2019s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research."
-    },
-    {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Krebs on Security",
       "category": "cybersecurity",
       "published": "2026-12-29T23:17:21+00:00",
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few"
-    },
-    {
-      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-29T21:19:00+00:00",
-      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had \u201cexperienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.\u201d"
-    },
-    {
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "link": "https://therecord.media/playstation-privacy-policy-ai",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-29T19:45:00+00:00",
-      "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers\u2019 personal data to train artificial intelligence."
-    },
-    {
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "link": "https://therecord.media/starlink-hack-vienna-students",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-29T16:45:00+00:00",
-      "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals\u2019 operating systems, earning a $100,000 bug bounty from SpaceX."
     },
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -259,22 +299,6 @@
       "category": "cybersecurity",
       "published": "2026-12-29T16:11:45+00:00",
       "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, th"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-29T16:07:53+00:00",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow a"
-    },
-    {
-      "title": "Testing environment for two AI models penetrated by attacker, Google says",
-      "link": "https://therecord.media/google-gemini-cyberattack-ai",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-29T15:45:00+00:00",
-      "summary": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said."
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -301,36 +325,12 @@
       "summary": "Y2K\u2019s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline."
     },
     {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-29T12:46:39+00:00",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw,"
-    },
-    {
       "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
       "link": "https://isc.sans.edu/diary/rss/33658",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-29T11:22:43+00:00",
       "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
-      "title": "How will we know when we\u2019ve found life beyond Earth?",
-      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-29T10:00:00+00:00",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly "
-    },
-    {
-      "title": "Four predictions for cybersecurity in 2027",
-      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-29T10:00:00+00:00",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week "
     }
   ]
 }
