@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:54:09.351975+00:00",
+  "generated_at": "2026-12-30T03:54:58.614158+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,30 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-30T02:38:42+00:00",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o"
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-30T02:00:00+00:00",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach."
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "published": "2026-12-29T23:17:21+00:00",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few"
+    },
     {
       "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
       "link": "https://therecord.media/wyoming-state-government-cyberattacks",
@@ -155,14 +179,6 @@
       "category": "ai",
       "published": "2026-12-29T10:00:00+00:00",
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week "
-    },
-    {
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-29T07:50:25+00:00",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 1"
     },
     {
       "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
@@ -315,22 +331,6 @@
       "category": "ai",
       "published": "2026-12-28T10:00:00+00:00",
       "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, o"
-    },
-    {
-      "title": "What\u2019s next in space for 2027",
-      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Technology Review",
-      "category": "ai",
-      "published": "2026-12-28T10:00:00+00:00",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated sa"
-    },
-    {
-      "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-      "link": "https://isc.sans.edu/diary/rss/33656",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-27T09:37:43+00:00",
-      "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
     }
   ]
 }
