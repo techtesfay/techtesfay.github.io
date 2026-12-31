@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:34:42.729643+00:00",
+  "generated_at": "2026-12-31T22:53:43.509117+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,46 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-31T15:17:26+00:00",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-31T14:37:00+00:00",
+      "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Ita"
+    },
+    {
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-31T14:30:54+00:00",
+      "summary": ""
+    },
+    {
+      "title": "France pulls the plug on state websites amid \u2018unprecedented\u2019 hacks",
+      "link": "https://therecord.media/france-cyberattacks-website-offline",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-31T14:15:00+00:00",
+      "summary": "The French government took its tax website offline and suspended driver\u2019s license applications following a cyber intrusion, with Prime Minister S\u00e9bastien Lecornu warning that an unprecedented wave of cyberattacks is disr"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "published": "2026-12-31T14:00:00+00:00",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year."
+    },
     {
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
       "link": "https://therecord.media/spain-football-rfef-cyberattack",
@@ -237,36 +277,12 @@
       "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption."
     },
     {
-      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
-      "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-30T20:52:00+00:00",
-      "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors."
-    },
-    {
-      "title": "Rhode Island cancels New Year court dates after cyberattack",
-      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-30T19:55:00+00:00",
-      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court\u2019s Chief Justice to issue an executive order suspending court dates until January 6."
-    },
-    {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
       "link": "https://isc.sans.edu/diary/rss/33662",
       "source": "SANS Internet Storm Center",
       "category": "cybersecurity",
       "published": "2026-12-30T15:45:03+00:00",
       "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-30T15:18:58+00:00",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb"
     },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -315,22 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-29T23:17:21+00:00",
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few"
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33660",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-29T15:39:31+00:00",
-      "summary": ""
-    },
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected \u2014 If You Act Now",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-29T14:30:00+00:00",
-      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize."
     }
   ]
 }
