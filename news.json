@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:01:20.646957+00:00",
+  "generated_at": "2026-12-31T13:34:42.729643+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,198 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "link": "https://therecord.media/spain-football-rfef-cyberattack",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-31T13:15:00+00:00",
+      "summary": "Spain\u2019s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses."
+    },
+    {
+      "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+      "link": "https://isc.sans.edu/diary/rss/33664",
+      "source": "SANS Internet Storm Center",
+      "category": "cybersecurity",
+      "published": "2026-12-31T12:39:55+00:00",
+      "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain wh"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-31T11:54:01+00:00",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential se"
+    },
+    {
+      "title": "European banks shut off online services as cyberattacks surge",
+      "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "category": "cybersecurity",
+      "published": "2026-12-31T11:00:00+00:00",
+      "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks \u2014 some after security breaches, others as a precaution \u2014 amid growing concerns that AI-enabled cyberattacks could "
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "category": "ai",
+      "published": "2026-12-31T10:00:00+00:00",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations\u2019 efforts to mitigate warming. But international transport\u2014including shipping\u2014is one of the Scandinavian nation\u2019s la"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google\u2019s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-31T08:51:31+00:00",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breac"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-31T08:48:35+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2026-12-31T08:34:19+00:00",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid pos"
+    },
+    {
+      "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+      "link": "https://arxiv.org/abs/2612.47206",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47206v1 Announce Type: new Abstract: Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models "
+    },
+    {
+      "title": "Practical code-based cryptosystems with a search-to-decision reduction",
+      "link": "https://arxiv.org/abs/2612.47245",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47245v1 Announce Type: new Abstract: Search-to-decision reductions guarantee that the decisional problems underlying IND-CPA security are as hard as the search problems targeted by attacks. Alekhnovich's crypt"
+    },
+    {
+      "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
+      "link": "https://arxiv.org/abs/2612.47364",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47364v1 Announce Type: new Abstract: Distributed Denial-of-Service (DDoS) attacks can overwhelm servers with malicious traffic and cause sudden downtime that is difficult to anticipate with conventional monito"
+    },
+    {
+      "title": "Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage",
+      "link": "https://arxiv.org/abs/2612.47400",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47400v1 Announce Type: new Abstract: In recent years, security operations centers (SOC) have been constrained less by detection coverage than by analyst time: alert volume routinely exceeds review capacity. By"
+    },
+    {
+      "title": "Human-in-the-Loop, Telemetry-Assisted Risk Assessment for Cyber and AI Risks",
+      "link": "https://arxiv.org/abs/2612.47437",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47437v1 Announce Type: new Abstract: We have entered an era where, alongside traditional cyber risks, new and even more sophisticated AI-related risks have emerged. These must be taken into account so that com"
+    },
+    {
+      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+      "link": "https://arxiv.org/abs/2612.47444",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47444v1 Announce Type: new Abstract: AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by chan"
+    },
+    {
+      "title": "Same Hardware, New Trust: Towards Post-Quantum Secure Boot with U-Boot",
+      "link": "https://arxiv.org/abs/2612.47454",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47454v1 Announce Type: new Abstract: Cryptographically relevant quantum computers pose a new threat of private key extraction in RSA-based firmware authentication. Although post quantum cryptography (PQC) is p"
+    },
+    {
+      "title": "What You See Is What You Fix: Measuring the Blind Spots of Concept Drift Adaptation",
+      "link": "https://arxiv.org/abs/2612.47456",
+      "source": "arXiv cs.CR",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47456v1 Announce Type: new Abstract: Machine learning-based malware detectors degrade in performance over time as malware and benign software evolve, a phenomenon known as concept drift. While a decade of rese"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "link": "https://arxiv.org/abs/2612.47202",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We"
+    },
+    {
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "link": "https://arxiv.org/abs/2612.47203",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decisio"
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "link": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guidelin"
+    },
+    {
+      "title": "Machine Studying",
+      "link": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47254v1 Announce Type: new Abstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can al"
+    },
+    {
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "link": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47265v1 Announce Type: new Abstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. "
+    },
+    {
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "link": "https://arxiv.org/abs/2612.47277",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present S"
+    },
+    {
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "link": "https://arxiv.org/abs/2612.47348",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47348v1 Announce Type: new Abstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms."
+    },
+    {
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "link": "https://arxiv.org/abs/2612.47351",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "arXiv:2612.47351v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, "
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -61,14 +253,6 @@
       "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court\u2019s Chief Justice to issue an executive order suspending court dates until January 6."
     },
     {
-      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-30T18:30:00+00:00",
-      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting t"
-    },
-    {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
       "link": "https://isc.sans.edu/diary/rss/33662",
       "source": "SANS Internet Storm Center",
@@ -85,36 +269,12 @@
       "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb"
     },
     {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-30T15:07:26+00:00",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve"
-    },
-    {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
       "source": "Dark Reading",
       "category": "cybersecurity",
       "published": "2026-12-30T14:00:00+00:00",
       "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week."
-    },
-    {
-      "title": "Slovakia confirms cyberattack on government systems",
-      "link": "https://therecord.media/slovakia-cyberattack-government-office",
-      "source": "The Record",
-      "category": "cybersecurity",
-      "published": "2026-12-30T13:15:00+00:00",
-      "summary": "Slovakia\u2019s Government Office \u2014 a body supporting the prime minister and cabinet \u2014 has taken some services offline as a precaution following a cyberattack."
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-30T11:42:48+00:00",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat "
     },
     {
       "title": "Job titles of the future: Neural implant trainer",
@@ -139,150 +299,6 @@
       "category": "ai",
       "published": "2026-12-30T10:00:00+00:00",
       "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief "
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-30T07:57:59+00:00",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr"
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-30T05:18:45+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities "
-    },
-    {
-      "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
-      "link": "https://arxiv.org/abs/2612.45480",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45480v1 Announce Type: new Abstract: Stateful defenses detect query-based black-box attacks by looking for patterns in past requests. Yet an adversarial example transferred from another model can fool a classi"
-    },
-    {
-      "title": "Dynamic Identifier Reconfiguration for Automotive CAN Cybersecurity: A Reproducible Evaluation of Synchronization Reliability",
-      "link": "https://arxiv.org/abs/2612.45559",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45559v1 Announce Type: new Abstract: Dynamic message-identifier reconfiguration is a potential moving-target defense for automotive Controller Area Networks (CAN), but inconsistent activation across electronic"
-    },
-    {
-      "title": "ciDoS: Denial of Continuous Integration Service",
-      "link": "https://arxiv.org/abs/2612.45629",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45629v1 Announce Type: new Abstract: This paper presents the first security analysis of continuous integration (CI) platforms under denial-of-service vectors (ciDoS). The key observation is that as part of the"
-    },
-    {
-      "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
-      "link": "https://arxiv.org/abs/2612.45632",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45632v1 Announce Type: new Abstract: Cloud coding agents send directory listings, searches, and code from a private repository to an inference provider that can retain and link sessions. A repository's skeleto"
-    },
-    {
-      "title": "ENS-LLM-IDS: Ensembles of Large Language Models for Network Intrusion Detection",
-      "link": "https://arxiv.org/abs/2612.45647",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45647v1 Announce Type: new Abstract: Network attacks continue to grow in number and complexity, which calls for accurate and adaptable intrusion detection. Large language models (LLMs) can classify network flo"
-    },
-    {
-      "title": "More Data Will Not Tell Them Apart: Packet Ambiguity Limits IoT Device Identification",
-      "link": "https://arxiv.org/abs/2612.45653",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45653v1 Announce Type: new Abstract: Inherent heterogeneity in hardware, software, and application requirements creates substantial data imbalance across IoT devices, posing a persistent challenge for packet-b"
-    },
-    {
-      "title": "Rounding Suffices: Gaussian Noise Discretization and Sampling for Private Federated Learning",
-      "link": "https://arxiv.org/abs/2612.45655",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45655v1 Announce Type: new Abstract: In private federated learning, noisy batch gradients are typically formed by summing individual device updates via secure aggregation, with each party adding an independent"
-    },
-    {
-      "title": "Provable Purchase: Verified Authorization and Evidence for Card Disputes",
-      "link": "https://arxiv.org/abs/2612.45670",
-      "source": "arXiv cs.CR",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45670v1 Announce Type: new Abstract: By the time a chargeback reaches an acquirer, the purchase may be weeks old, and the merchant has a short window to explain what happened using records scattered across che"
-    },
-    {
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "link": "https://arxiv.org/abs/2612.45468",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed "
-    },
-    {
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "link": "https://arxiv.org/abs/2612.45484",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents i"
-    },
-    {
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "link": "https://arxiv.org/abs/2612.45506",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish succe"
-    },
-    {
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "link": "https://arxiv.org/abs/2612.45519",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geome"
-    },
-    {
-      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
-      "link": "https://arxiv.org/abs/2612.45553",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends "
-    },
-    {
-      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-      "link": "https://arxiv.org/abs/2612.45556",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval"
-    },
-    {
-      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-      "link": "https://arxiv.org/abs/2612.45560",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assu"
-    },
-    {
-      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
-      "link": "https://arxiv.org/abs/2612.45601",
-      "source": "arXiv cs.AI",
-      "category": "research",
-      "published": "2026-12-30T05:00:00+00:00",
-      "summary": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energ"
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -315,22 +331,6 @@
       "category": "cybersecurity",
       "published": "2026-12-29T14:30:00+00:00",
       "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize."
-    },
-    {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "published": "2026-12-29T14:00:00+00:00",
-      "summary": "Y2K\u2019s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline."
-    },
-    {
-      "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33658",
-      "source": "SANS Internet Storm Center",
-      "category": "cybersecurity",
-      "published": "2026-12-29T11:22:43+00:00",
-      "summary": "[This is a Guest Diary by Trevor Baumann, an ISC intern as part of the SANS.edu BACS program]"
     }
   ]
 }
