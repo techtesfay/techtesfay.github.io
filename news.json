@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:53:43.509117+00:00",
+  "generated_at": "2027-01-01T04:18:54.430944+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2027-01-01T02:03:26+00:00",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr"
+    },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -259,14 +267,6 @@
       "category": "cybersecurity",
       "published": "2026-12-31T01:18:44+00:00",
       "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-31T01:14:13+00:00",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness tha"
     },
     {
       "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
