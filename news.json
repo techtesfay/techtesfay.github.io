@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:57:32.675064+00:00",
+  "generated_at": "2027-01-02T03:51:42.772755+00:00",
   "sources": [
     "The Hacker News",
     "Krebs on Security",
@@ -12,6 +12,14 @@
     "OpenAI News"
   ],
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "published": "2027-01-02T01:52:58+00:00",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code"
+    },
     {
       "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
       "link": "https://isc.sans.edu/diary/rss/33666",
@@ -203,14 +211,6 @@
       "category": "cybersecurity",
       "published": "2027-01-01T02:03:26+00:00",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "published": "2026-12-31T15:17:26+00:00",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p"
     },
     {
       "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
